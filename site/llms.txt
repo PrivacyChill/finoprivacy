@@ -1,10 +1,10 @@
 # Fino
 
-> Fino is a free, independent website about EU privacy law. It has a searchable database of 5,013 fines and data protection decisions from data protection authorities in 33 countries (about €8.67 billion in fines; the decisions of Switzerland are under its own national act, not the GDPR), the full GDPR text with every article linked to the decisions that cite it, the full EU AI Act as amended in 2026, and plain-English explainers that answer common compliance questions with the rules and real decisions. Not legal advice.
+> Fino is a free, independent website about EU privacy law. It has a searchable database of 5,011 fines and data protection decisions from data protection authorities in 33 countries (about €8.67 billion in fines; the decisions of Switzerland are under its own national act, not the GDPR), the full GDPR text with every article linked to the decisions that cite it, the full EU AI Act as amended in 2026, and plain-English explainers that answer common compliance questions with the rules and real decisions. Not legal advice.
 
 Facts about the data:
 
-- Sources: the CMS Enforcement Tracker and GDPRhub (noyb), both CC BY-NC-SA 4.0, and Fino's own readings of official documents (2,799 decisions read), with duplicates merged. Nearly every decision links to the regulator's original.
+- Sources: the CMS Enforcement Tracker and GDPRhub (noyb), both CC BY-NC-SA 4.0, and Fino's own readings of official documents (2,829 decisions read), with duplicates merged. Nearly every decision links to the regulator's original.
 - Each decision has a permanent page at https://finoprivacy.com/decisions/<case number>.html, for example https://finoprivacy.com/decisions/ND-ES-105.html. The case number (e.g. ND/ES/105) is Fino's own: year / country code / number.
 - Fines in other currencies are converted to euro at the European Central Bank rate of the decision date and marked as estimates (≈).
 - Private individuals are never named; they are described (for example "Doctor").
@@ -12,7 +12,7 @@ Facts about the data:
 
 ## Connector
 
-- [Fino with your AI](https://finoprivacy.com/ai/): a free, read-only connector (an MCP server) that lets an AI app look things up in Fino. It works with Claude today, in four steps; ChatGPT, Gemini and Microsoft Copilot are marked "coming soon" (Fino has not tested them yet). What it holds: decisions from every country Fino holds (5,013 from 33 countries), 28 laws, 53 Court of Justice judgments, 27 EDPB documents and Fino's 17 documents (each in English, Italian and German). Each decision, law article, document, key case, Court of Justice judgment and EDPB guidance document in its answers links to its Fino page. In Claude, add it as a custom connector with this address (no login, no key): https://fino-mcp-grafvxvlzq-ey.a.run.app/mcp
+- [Fino with your AI](https://finoprivacy.com/ai/): a free, read-only connector (an MCP server) that lets an AI app look things up in Fino. It works with Claude today, in four steps; ChatGPT, Gemini and Microsoft Copilot are marked "coming soon" (Fino has not tested them yet). What it holds: decisions from every country Fino holds (5,011 from 33 countries), 28 laws, 53 Court of Justice judgments, 27 EDPB documents and Fino's 17 documents (each in English, Italian and German). Each decision, law article, document, key case, Court of Justice judgment and EDPB guidance document in its answers links to its Fino page. In Claude, add it as a custom connector with this address (no login, no key): https://fino-mcp-grafvxvlzq-ey.a.run.app/mcp
 - No account or login on Fino's side; nothing is uploaded and no search text is kept. Drafts are for a professional to check. Not legal advice. What it records: https://finoprivacy.com/Privacy.html#connector (section 04).
 
 ## Explainers
@@ -32,7 +32,7 @@ Facts about the data:
 ## The GDPR
 
 - [The full text, 99 articles and 173 recitals](https://finoprivacy.com/gdpr/)
-- [Article 5: Principles relating to processing of personal data](https://finoprivacy.com/gdpr/article-5.html): 2,281 decisions cite it
+- [Article 5: Principles relating to processing of personal data](https://finoprivacy.com/gdpr/article-5.html): 2,280 decisions cite it
 - [Article 6: Lawfulness of processing](https://finoprivacy.com/gdpr/article-6.html): 1,559 decisions cite it
 - [Article 7: Conditions for consent](https://finoprivacy.com/gdpr/article-7.html): 169 decisions cite it
 - [Article 9: Processing of special categories of personal data](https://finoprivacy.com/gdpr/article-9.html): 353 decisions cite it
@@ -42,9 +42,9 @@ Facts about the data:
 - [Article 15: Right of access by the data subject](https://finoprivacy.com/gdpr/article-15.html): 451 decisions cite it
 - [Article 17: Right to erasure (‘right to be forgotten’)](https://finoprivacy.com/gdpr/article-17.html): 280 decisions cite it
 - [Article 21: Right to object](https://finoprivacy.com/gdpr/article-21.html): 163 decisions cite it
-- [Article 24: Responsibility of the controller](https://finoprivacy.com/gdpr/article-24.html): 263 decisions cite it
-- [Article 25: Data protection by design and by default](https://finoprivacy.com/gdpr/article-25.html): 311 decisions cite it
-- [Article 28: Processor](https://finoprivacy.com/gdpr/article-28.html): 205 decisions cite it
+- [Article 24: Responsibility of the controller](https://finoprivacy.com/gdpr/article-24.html): 262 decisions cite it
+- [Article 25: Data protection by design and by default](https://finoprivacy.com/gdpr/article-25.html): 310 decisions cite it
+- [Article 28: Processor](https://finoprivacy.com/gdpr/article-28.html): 206 decisions cite it
 - [Article 32: Security of processing](https://finoprivacy.com/gdpr/article-32.html): 926 decisions cite it
 - [Article 58: Powers](https://finoprivacy.com/gdpr/article-58.html): 290 decisions cite it
 
@@ -129,7 +129,7 @@ Facts about the data:
 - [Malta](https://finoprivacy.com/countries/malta/): 23 decisions, €397,500 in 16 fines with a published amount
 - [Netherlands](https://finoprivacy.com/countries/netherlands/): 51 decisions, €1.28 billion in 43 fines with a published amount
 - [Norway](https://finoprivacy.com/countries/norway/): 103 decisions, about €22.7 million in 67 fines with a published amount, and 5 more fines with no published amount
-- [Poland](https://finoprivacy.com/countries/poland/): 145 decisions, about €22.5 million in 122 fines with a published amount
+- [Poland](https://finoprivacy.com/countries/poland/): 143 decisions, about €22.4 million in 120 fines with a published amount
 - [Portugal](https://finoprivacy.com/countries/portugal/): 12 decisions, €6.3 million in 8 fines with a published amount
 - [Romania](https://finoprivacy.com/countries/romania/): 312 decisions, about €2.4 million in 310 fines with a published amount
 - [Slovakia](https://finoprivacy.com/countries/slovakia/): 13 decisions, €139,800 in 8 fines with a published amount, and 4 more fines with no published amount
