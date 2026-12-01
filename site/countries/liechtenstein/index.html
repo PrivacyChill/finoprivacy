@@ -21,10 +21,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preload" href="/fonts/fraunces-300-800-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/fino.css?v=cc7fcc355be2">
-<link rel="stylesheet" href="/assets/find.css?v=fa77cf47b19b">
+<link rel="stylesheet" href="/assets/fino.css?v=af660c7a4be5">
+<link rel="stylesheet" href="/assets/find.css?v=bcbec05db6a6">
 <script>/* light unless the visitor chose dark */ (() => { let m = null; try { m = localStorage.getItem('mode'); } catch (e) {} if (m !== 'dark') document.documentElement.dataset.mode = 'light'; })();</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://finoprivacy.com/countries/liechtenstein/","url":"https://finoprivacy.com/countries/liechtenstein/","name":"GDPR fines and decisions in Liechtenstein","description":"1 GDPR decision in Liechtenstein. The regulators, the figures by year, the most cited topics, and every decision, each with its source. Not legal advice.","inLanguage":"en","dateModified":"2026-11-22","publisher":{"@id":"https://finoprivacy.com/#org"},"about":{"@type":"Place","name":"Liechtenstein"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Fino","item":"https://finoprivacy.com/"},{"@type":"ListItem","position":2,"name":"Countries","item":"https://finoprivacy.com/countries/"},{"@type":"ListItem","position":3,"name":"Liechtenstein"}]},{"@type":"Organization","@id":"https://finoprivacy.com/#org","name":"Fino","url":"https://finoprivacy.com/","logo":"https://finoprivacy.com/og/fino-logo.png"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://finoprivacy.com/countries/liechtenstein/","url":"https://finoprivacy.com/countries/liechtenstein/","name":"GDPR fines and decisions in Liechtenstein","description":"1 GDPR decision in Liechtenstein. The regulators, the figures by year, the most cited topics, and every decision, each with its source. Not legal advice.","inLanguage":"en","dateModified":"2026-12-01","publisher":{"@id":"https://finoprivacy.com/#org"},"about":{"@type":"Place","name":"Liechtenstein"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Fino","item":"https://finoprivacy.com/"},{"@type":"ListItem","position":2,"name":"Countries","item":"https://finoprivacy.com/countries/"},{"@type":"ListItem","position":3,"name":"Liechtenstein"}]},{"@type":"Organization","@id":"https://finoprivacy.com/#org","name":"Fino","url":"https://finoprivacy.com/","logo":"https://finoprivacy.com/og/fino-logo.png"}]}</script>
 <style>/* Country pages (/countries/<name>/ and /countries/), built by pipeline/build_countries.mjs. The shared parts (.pg-head, .facts-row, .sec-row, .results, .panel, .finder, .filters) come from assets/fino.css and find.css;
    the bands, rooms and stamps are the home page's (design/refresh, plan row 427): a hero on dotted paper with the country's name as the star, its case file, the figures in a pink room, the years in an olive one. */
 /* the hero: the flag, the name, one sentence, and the biggest fine as a case file */
@@ -65,12 +65,14 @@
 
 /* the key figures, in a room of their own: the same facts, large */
 .cp-room > .wrap { padding-block: 46px 52px; }
-.cp-room .cp-figs.facts-row { display: grid; grid-auto-flow: row; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 1.4fr) minmax(0, 2fr); margin: 0; border-top: 2px solid var(--ink); border-bottom: 0; }
+.cp-room .cp-figs.facts-row { display: grid; grid-auto-flow: row; grid-template-columns: minmax(0, .85fr) minmax(0, 1.65fr) minmax(0, 1.15fr) minmax(0, 2.35fr); margin: 0; border-top: 2px solid var(--ink); border-bottom: 0; }
 .cp-room .cp-figs.facts-row.nofine { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }   /* two figures since 22 Nov 2026: Decisions, Fines (the read figure left the tile) */
 .cp-room .cp-figs.facts-row > div { grid-column: span 1; padding: 20px 20px 24px 0; border: 0; min-width: 0; }
 .cp-room .cp-figs.facts-row > div + div { padding-left: 22px; border-left: 1px solid var(--line); }
 .cp-figs dt { margin: 0 0 10px; font-size: 0.78rem; }
 .cp-figs dd { font-family: var(--display); font-variation-settings: "SOFT" 100, "opsz" 144; font-weight: 800; font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: 1; letter-spacing: -0.025em; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.cp-figs .f3 dd { font-size: clamp(1.5rem, 2.6vw, 2.55rem); }
+.cp-figs .f3 dd > a, .cp-figs .f2 dd { white-space: nowrap; }
 .cp-figs .f2.lg dd { font-size: clamp(1.5rem, 2.2vw, 1.8rem); }
 .cp-figs.nofine .f1 dd { font-size: clamp(1.5rem, 2.4vw, 2rem); line-height: 1.1; }
 .cp-figs dd small { display: block; margin-top: 8px; font-family: var(--body); font-variation-settings: normal; font-weight: 400; font-size: 1rem; line-height: 1.35; letter-spacing: 0; color: var(--muted); }
@@ -85,7 +87,7 @@
   .cp-room .cp-figs.facts-row > .r { padding-left: 16px; border-left: 1px solid var(--line); }
   .cp-room .cp-figs.facts-row > div:first-child, .cp-room .cp-figs.facts-row > .r:nth-child(2) { border-top: 0; }
   .cp-figs dd { font-size: 1.9rem; }
-  .cp-room .cp-figs.facts-row > .w dd { font-size: 2.3rem; }
+  .cp-room .cp-figs.facts-row > .w dd { font-size: clamp(1.6rem, 7.2vw, 2.3rem); }
   .cp-room .cp-figs.facts-row.nofine > .f1 dd { font-size: 1.5rem; }
 }
 
@@ -164,11 +166,9 @@
 
 /* the full list: search, filters, tally */
 .cp-find { margin-bottom: 4px; }
-.cp-find summary { cursor: pointer; font-family: var(--mono); font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--latte-muted); padding: 6px 2px; width: fit-content; }
-.cp-find summary:focus-visible { outline: 3px solid var(--go-deep); outline-offset: 2px; border-radius: 6px; }
-.cp-find .filters { grid-template-columns: repeat(5, minmax(0, 1fr)); margin-top: 8px; }
+.cp-find .filters { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 @media (max-width: 980px) { .cp-find .filters { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (max-width: 560px) { .cp-find .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .cp-find .fsheet .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .cp-tally { padding-top: 22px; font-size: 1.02rem; min-height: 1.6em; }
 .cp-tally b { font-family: var(--display); font-weight: 650; font-size: 1.3rem; }
 .cp .r-tools { padding-block: 12px 10px; }
@@ -278,19 +278,25 @@
   </div>
 </header>
 
-<main id="main"><section class="cp-hero" data-room="dots"><div class="wrap cp"><nav class="crumbs" aria-label="Breadcrumb"><a href="/fines.html">Fines</a><span aria-hidden="true">/</span><a href="/countries/">Countries</a><span aria-hidden="true">/</span><span aria-current="page">Liechtenstein</span></nav><div class="cp-title"><p class="eyebrow"><img class="flag xl" src="/flags/li.svg" alt="" width="72" height="72"><span>Country</span></p><h1 class="cp-h1" style="--nl:13"><span class="pre">GDPR fines and decisions in</span> <span class="nm">Liechtenstein</span></h1><p class="cp-lede">Fino holds 1 decision from the Data Protection Authority of Liechtenstein, dated 2020.</p></div><div class="cp-file"><p class="files-h"><img class="clay" src="/assets/clay/fino-magnifier.webp" alt="" width="520" height="543" decoding="async"><span>The latest decision from Liechtenstein. The file says how Fino read it.</span></p><article class="cfile"><p class="cf-id">Fino file 2020/LI/001</p><p class="cf-meta"><img class="flag" src="/flags/li.svg" alt="" width="22" height="22">Liechtenstein &middot; 2020</p><p class="cf-who"><a class="unnamed" href="/decisions/2020-LI-001.html">Not named in the source</a></p><p class="cf-amt txt">CHF 4,500 on average across two fines (one final, one annulled on appeal)</p><p class="cf-stamps"><span class="stamp plain">Summary only</span></p></article></div></div></section>
+<main id="main"><section class="cp-hero" data-room="dots"><div class="wrap cp"><nav class="crumbs" aria-label="Breadcrumb"><a href="/fines.html">Fines</a><span aria-hidden="true">/</span><a href="/countries/">Countries</a><span aria-hidden="true">/</span><span aria-current="page">Liechtenstein</span></nav><div class="cp-title"><p class="eyebrow"><img class="flag xl" src="/flags/li.svg" alt="" width="72" height="72"><span>Country</span></p><h1 class="cp-h1" style="--nl:13"><span class="pre">GDPR fines and decisions in</span> <span class="nm">Liechtenstein</span></h1><p class="cp-lede">Fino holds 1 decision from the Data Protection Authority of Liechtenstein, dated 2020.</p></div><div class="cp-file"><p class="files-h"><img class="clay" src="/assets/clay/fino-magnifier.webp" alt="" width="520" height="543" decoding="async"><span>The latest decision from Liechtenstein. The file says how Fino read it.</span></p><article class="cfile"><p class="cf-id">Fino file 2020/LI/001</p><p class="cf-meta"><img class="flag" src="/flags/li.svg" alt="" width="22" height="22">Liechtenstein &middot; 2020</p><p class="cf-who"><a class="unnamed" href="/decisions/2020-LI-001.html">Not named in the source</a></p><p class="cf-amt txt">CHF 4,500 on average across two fines (one final, one annulled on appeal)</p><p class="cf-stamps"><span class="stamp plain">Not read yet</span></p></article></div></div></section>
 <section class="cp-room" data-room="pink" aria-label="Key figures"><div class="wrap cp"><dl class="facts-row cp-figs nofine"><div class="f0 w"><dt>Decisions</dt><dd>1</dd></div><div class="f1 w"><dt>Fines</dt><dd>No published amount<small>1 fine with no published amount</small></dd></div></dl><p class="pg-intro">It records a fine whose amount was not published. Every page says where its facts come from.</p></div></section>
 <div class="wrap cp"><div class="sec-rows"><section class="sec-row" aria-labelledby="s-regulators"><div class="sec-lbl"><span class="sec-n" aria-hidden="true">01</span><h2 id="s-regulators">The regulator</h2></div><div class="sec-body"><ul class="cp-regs one"><li><b>Data Protection Authority of Liechtenstein</b><span class="local"><span lang="de">Datenschutzstelle</span></span><span class="meta"><a href="https://www.datenschutzstelle.li" rel="noopener">datenschutzstelle.li &#8599;</a><span>1 decision on Fino</span></span></li></ul></div></section><section class="sec-row" aria-labelledby="s-biggest"><div class="sec-lbl"><span class="sec-n" aria-hidden="true">02</span><h2 id="s-biggest">Biggest fines</h2></div><div class="sec-body"><p class="cp-note">1 decision here records a fine whose amount was not published: it is not ranked and in no total above.</p></div></section></div></div>
 <section class="cp-room cp-yrs" data-room="olive"><div class="wrap cp"><div class="sec-rows"><section class="sec-row" aria-labelledby="s-years"><div class="sec-lbl"><span class="sec-n" aria-hidden="true">03</span><h2 id="s-years">Decisions by year</h2></div><div class="sec-body"><ol class="cp-years" aria-label="Decisions by year"><li><span class="y">2020</span><span class="bar" aria-hidden="true"><i style="width:100.0%"></i></span><b>1</b></li></ol></div></section></div></div></section>
 <div class="wrap cp"><div class="sec-rows"><section class="sec-row" aria-labelledby="s-cited"><div class="sec-lbl"><span class="sec-n" aria-hidden="true">04</span><h2 id="s-cited">Most cited articles and topics</h2></div><div class="sec-body"><div class="cp-two"><div><h3 class="cp-h3" style="margin-top:0">Topics</h3><ol class="cp-top"><li><span class="row t"><span>Data principles</span><b>1</b></span></li></ol></div></div><p class="cp-note" style="margin-top:12px">A decision counts once for each article or topic it names. The topics come from simple rules, not from reading each decision: use them as a guide.</p></div></section><section class="sec-row" aria-labelledby="s-all"><div class="sec-lbl"><span class="sec-n" aria-hidden="true">05</span><h2 id="s-all">All 1 decision</h2></div><div class="sec-body"><div class="finder panel cp-find" role="search">
       <label class="search" for="cp-q"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="cp-q" type="search" aria-label="Search this country&rsquo;s decisions" placeholder="Company, case number or a word like &ldquo;cookies&rdquo;" autocomplete="off"></label>
-      <details id="cp-filters"><summary>Filters</summary><div class="filters">
+      <button type="button" class="fbtn" id="cp-fbtn" aria-expanded="false" aria-controls="cp-fsheet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>Filters<span class="fn" id="cp-fn"></span></button>
+      <div class="fback" id="cp-fback" hidden></div>
+      <div class="fsheet" id="cp-fsheet" aria-label="Filters">
+        <div class="fs-head"><b>Filters</b><button type="button" class="fs-x" id="cp-fs-x" aria-label="Close filters"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+        <div class="filters">
         <label for="cp-year">Year<select id="cp-year"><option value="">All years</option><option value="2020">2020 (1)</option></select></label>
         <label for="cp-sector">Sector<select id="cp-sector"><option value="">All sectors</option></select></label>
         <label for="cp-art">GDPR article<select id="cp-art"><option value="">All articles</option></select></label>
         <label for="cp-outcome">Outcome<select id="cp-outcome"><option value="">All outcomes</option><option value="finenone">Fine, amount not published (1)</option></select></label>
         <label for="cp-band">Fine size<select id="cp-band"><option value="">Any size</option><option value="0-1e4">Under €10k</option><option value="1e4-1e5">€10k–100k</option><option value="1e5-1e6">€100k–1m</option><option value="1e6-1e7">€1m–10m</option><option value="1e7-1e12">Over €10m</option></select></label>
-      </div></details>
+      </div>
+        <button type="button" class="fs-go" id="cp-fs-go">Show results</button>
+      </div>
     </div>
     <div class="cp-tally" id="cp-tally" aria-live="polite"></div>
     <div class="r-tools"><button type="button" class="linkbtn" id="cp-clear" hidden>Clear filters</button><div class="right"><label for="cp-sort" class="legend">Sort</label><select id="cp-sort"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="big">Biggest fine</option><option value="small">Smallest fine</option></select></div></div>
@@ -365,7 +371,7 @@
 </footer>
 
 <script src="/assets/fino.js?v=6773a6e05e3b" defer></script>
-<script src="/assets/find.js?v=fa77cf47b19b" defer></script>
+<script src="/assets/find.js?v=bcbec05db6a6" defer></script>
 <script>/* The full list of decisions on a country page: search and the same filters as the fines page (year, sector, GDPR article, outcome, fine size), a sort, and
    "show more". The rows are plain links in the page, so the list reads without JavaScript; this only hides and shows them. Nothing typed leaves the browser. */
 (() => {
@@ -375,6 +381,7 @@
   const rows = [...list.children];
   const q = $('cp-q'), tally = $('cp-tally'), more = $('cp-more'), sortSel = $('cp-sort'), clear = $('cp-clear');
   const sel = { y: $('cp-year'), s: $('cp-sector'), a: $('cp-art'), o: $('cp-outcome'), b: $('cp-band') };
+  const sheet = $('cp-fsheet'), back = $('cp-fback'), fbtn = $('cp-fbtn'), fn = $('cp-fn'), go = $('cp-fs-go');
   const PAGE = 40;
   let shown = PAGE;
   const num = n => n.toLocaleString('en-GB');
@@ -409,6 +416,9 @@
     $('cp-empty').hidden = hits.length > 0;
     more.innerHTML = hits.length > shown ? `<button type="button" class="btn" id="cp-more-btn">Show ${Math.min(PAGE, hits.length - shown)} more <span class="muted" style="font-weight:400">of ${num(hits.length - shown)} left</span></button>` : '';
     clear.hidden = !active();
+    const nSel = Object.values(sel).filter(s => s && s.value).length;
+    if (fn) fn.textContent = nSel ? String(nSel) : '';
+    if (go) go.textContent = hits.length ? `Show ${num(hits.length)} ${hits.length === 1 ? 'decision' : 'decisions'}` : 'Nothing matches yet';
   }
   const reset = () => { shown = PAGE; render(); };
   q.addEventListener('input', reset);
@@ -416,8 +426,20 @@
   sortSel.addEventListener('change', () => { const f = document.createDocumentFragment(); rows.sort(BY[sortSel.value]).forEach(li => f.appendChild(li)); list.appendChild(f); reset(); });
   more.addEventListener('click', e => { if (e.target.closest('#cp-more-btn')) { shown += PAGE; render(); } });
   clear.addEventListener('click', () => { q.value = ''; for (const s of Object.values(sel)) if (s) s.value = ''; reset(); q.focus(); });
-  const det = $('cp-filters');
-  if (det && matchMedia('(min-width: 761px)').matches) det.open = true;
+  const setSheet = open => {
+    if (!sheet) return;
+    sheet.classList.toggle('open', open);
+    back.hidden = !open;
+    document.documentElement.classList.toggle('sheet-open', open);
+    fbtn.setAttribute('aria-expanded', String(open));
+    if (open) $('cp-fs-x').focus();
+    else if (document.activeElement && sheet.contains(document.activeElement)) fbtn.focus();
+  };
+  if (matchMedia('(max-width: 760px)').matches) q.placeholder = 'Search decisions';
+  if (fbtn) fbtn.addEventListener('click', () => setSheet(true));
+  [$('cp-fs-x'), go, back].forEach(el => { if (el) el.addEventListener('click', () => setSheet(false)); });
+  if (sheet) sheet.addEventListener('keydown', e => { if (e.key === 'Escape') setSheet(false); });
+  matchMedia('(min-width: 761px)').addEventListener('change', e => { if (e.matches) setSheet(false); });
   render();
 })();
 </script>

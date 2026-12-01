@@ -100,7 +100,7 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
 .laws-menu span { grid-column: 1; font-size: 0.85rem; color: var(--latte-muted); }
 .laws-menu .soon-law { opacity: .75; }
 .laws-menu em { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-style: normal; font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.06em; text-transform: uppercase; padding: 3px 7px; border-radius: 6px; background: #FFE1E8; color: #A3304F; }
-.mode { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; padding: 0; }
+.mode { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; padding: 0; }
 .mode:hover { border-color: var(--ink); }
 .mode svg { width: 20px; height: 20px; }
 /* The icon turns into the other one: the sun spins away as its rays pull in, the moon swings in along a small arc.
@@ -151,6 +151,10 @@ html { scroll-padding-top: calc(var(--head-h, 80px) + 12px); }
 /* Shared type */
 .crumbs { font-family: var(--mono); font-size: 0.82rem; color: var(--muted); margin: 30px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .crumbs a { text-decoration: none; padding-block: 12px; margin-block: -12px; }   /* a 44 px target without moving the text */
+@media (max-width: 760px) {
+  .crumbs a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 12px 6px; margin: -12px -6px; }
+  .eurlex { min-height: 44px; padding: 8px 14px 8px 10px; }
+}
 .crumbs a:hover { color: var(--ink); text-decoration: underline; }
 .eyebrow { font-family: var(--mono); font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0 0 14px; }
 h1 { font-family: var(--display); font-variation-settings: "SOFT" 100, "opsz" 144; font-weight: 560; font-size: clamp(2.2rem, 5vw, 3.9rem); line-height: 1.0; letter-spacing: -0.025em; margin: 0 0 16px; text-wrap: balance; overflow-wrap: anywhere; }
@@ -722,6 +726,20 @@ footer .foot-base { border-top: 1.5px solid currentColor; padding-top: 16px; dis
   .fback:not([hidden]) { display: block; position: fixed; inset: 0; z-index: 55; background: rgba(20, 14, 10, .4); animation: fade-in var(--fast) var(--ease) both; }
   html.sheet-open { overflow: hidden; }
 }
+.sticky-chips { display: none; }
+@media (max-width: 760px) {
+  .sticky-chips:not([hidden]) {
+    display: flex; align-items: center; gap: 8px;
+    position: sticky; top: var(--head-h, 64px); z-index: 25;
+    margin: 0 -20px; padding: 8px 20px;
+    background: var(--bg); border-bottom: 1px solid var(--line);
+  }
+  .sticky-chips .fbtn { flex: none; height: 44px; padding: 0 14px; font-size: 0.9rem; }
+  .sb-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: nowrap; gap: 8px; overflow-x: auto; scrollbar-width: none; min-width: 0; flex: 1; }
+  .sb-list::-webkit-scrollbar { display: none; }
+  .sb-list li { flex: none; }
+  .sb-list .fchip, .sb-list .linkbtn { min-height: 44px; white-space: nowrap; }
+}
 @keyframes fade-in { from { opacity: 0; } }
 /* When a filter or the search changes the list (staging): the rows fade in quickly and the count flashes once */
 #results.fresh { animation: fade-in var(--fast) var(--ease); }
@@ -753,6 +771,7 @@ html.is-loading footer { visibility: hidden; }
 @keyframes f-sheet { 0%, 12% { transform: none; opacity: 1; } 58% { transform: translate(-66px, -18px) rotate(-14deg); opacity: 1; } 72%, 100% { transform: translate(-74px, -22px) rotate(-16deg) scale(.5); opacity: 0; } }
 @keyframes f-tick { 0%, 60% { opacity: 0; transform: scale(.4); } 70% { opacity: 1; transform: scale(1.15); } 78%, 92% { opacity: 1; transform: scale(1); } 100% { opacity: 0; transform: scale(1); } }
 @media (prefers-reduced-motion: reduce) { .fetch-art .bob, .fetch-art .ant, .fetch-art .scan, .fetch-art .sheet { animation: none; } .fetch-art .tick { animation: none; opacity: 1; } }
+.facts-row dd .stamp { font-size: 0.7rem; padding: 4px 8px 3px; white-space: normal; line-height: 1.3; transform: none; }
 /* refresh-tokens: site refresh "Read in the original" (14 Nov 2026). The shared design language, kept calm on the reading pages: heavier titles, a status
    is a stamp, quoted words sit on the pink marker. One source (design/refresh/tokens.css), written into fines.html (from which fino.css is built) and into
    the hand-written pages that carry their own styles, by design/refresh/sync_tokens.py. */

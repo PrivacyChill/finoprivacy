@@ -12,7 +12,7 @@
 <link rel="preload" href="fonts/fraunces-300-800-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script>/* light unless the visitor chose dark */ (() => { let m = null; try { m = localStorage.getItem('mode'); } catch (e) {} if (m !== 'dark') document.documentElement.dataset.mode = 'light'; })();</script>
 <link rel="preload" href="/assets/fino.js?v=6773a6e05e3b" as="script">
-<link rel="stylesheet" href="/assets/fino.css?v=cc7fcc355be2">
+<link rel="stylesheet" href="/assets/fino.css?v=af660c7a4be5">
 
 
 
@@ -20,7 +20,7 @@
 
 
 
-<link rel="stylesheet" href="/assets/find.css?v=fa77cf47b19b">
+<link rel="stylesheet" href="/assets/find.css?v=bcbec05db6a6">
 
 <!-- seo -->
 <meta property="og:type" content="website">
@@ -34,7 +34,7 @@
 <meta property="og:image:alt" content="Fino, the mascot of the site, next to the words: GDPR fines and decisions, in plain English">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Dataset","@id":"https://finoprivacy.com/fines.html#dataset","name":"Fino: GDPR fines and decisions","description":"5,021 GDPR fines and decisions by data protection authorities in 33 countries, from 2018 to today, with the regulator, the date, the fine in euro (other currencies converted at the ECB rate and marked as estimates), the GDPR articles involved, a short summary and links to the decision or its source. Built from the CMS Enforcement Tracker and GDPRhub (noyb) and Fino's own readings of the regulators' documents, with duplicates merged. Private individuals are not named.","url":"https://finoprivacy.com/fines.html","license":"https://creativecommons.org/licenses/by-nc-sa/4.0/","isAccessibleForFree":true,"inLanguage":"en","creditText":"Fino (finoprivacy.com), CC BY-NC-SA 4.0. Built from the CMS Enforcement Tracker and GDPRhub (noyb), both CC BY-NC-SA 4.0, and Fino’s own readings of the regulators’ documents.","citation":"Fino, GDPR fines and decisions, finoprivacy.com/fines.html","measurementTechnique":"Records from the CMS Enforcement Tracker and GDPRhub merged by case; each decision linked to its regulator’s original where there is one; fines in other currencies converted at the European Central Bank rate of the decision date and marked as estimates.","creator":{"@id":"https://finoprivacy.com/#org"},"publisher":{"@id":"https://finoprivacy.com/#org"},"isBasedOn":["https://www.enforcementtracker.com/","https://gdprhub.eu/"],"keywords":["GDPR fines","GDPR enforcement","data protection authority decisions","privacy fines Europe","DPA decisions"],"temporalCoverage":"2018/2026-11-17","spatialCoverage":"Europe","dateModified":"2026-11-23","variableMeasured":["Fine amount in euro","Decision date","Country","Data protection authority","GDPR articles","Outcome","Sector"],"distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://finoprivacy.com/data/cases.json"}]},{"@type":"WebPage","@id":"https://finoprivacy.com/fines.html","url":"https://finoprivacy.com/fines.html","name":"GDPR fines and decisions","description":"Search 5,021 GDPR fines and decisions from 33 countries and read the GDPR with each article linked to the fines that cite it. Free, no sign-up.","mainEntity":{"@id":"https://finoprivacy.com/fines.html#dataset"}},{"@type":"Organization","@id":"https://finoprivacy.com/#org","name":"Fino","url":"https://finoprivacy.com/","logo":"https://finoprivacy.com/og/fino-logo.png"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Dataset","@id":"https://finoprivacy.com/fines.html#dataset","name":"Fino: GDPR fines and decisions","description":"5,021 GDPR fines and decisions by data protection authorities in 33 countries, from 2018 to today, with the regulator, the date, the fine in euro (other currencies converted at the ECB rate and marked as estimates), the GDPR articles involved, a short summary and links to the decision or its source. Built from the CMS Enforcement Tracker and GDPRhub (noyb) and Fino's own readings of official documents, with duplicates merged. Private individuals are not named.","url":"https://finoprivacy.com/fines.html","license":"https://creativecommons.org/licenses/by-nc-sa/4.0/","isAccessibleForFree":true,"inLanguage":"en","creditText":"Fino (finoprivacy.com), CC BY-NC-SA 4.0. Built from the CMS Enforcement Tracker and GDPRhub (noyb), both CC BY-NC-SA 4.0, and Fino’s own readings of official documents.","citation":"Fino, GDPR fines and decisions, finoprivacy.com/fines.html","measurementTechnique":"Records from the CMS Enforcement Tracker and GDPRhub merged by case; each decision linked to its regulator’s original where there is one; fines in other currencies converted at the European Central Bank rate of the decision date and marked as estimates.","creator":{"@id":"https://finoprivacy.com/#org"},"publisher":{"@id":"https://finoprivacy.com/#org"},"isBasedOn":["https://www.enforcementtracker.com/","https://gdprhub.eu/"],"keywords":["GDPR fines","GDPR enforcement","data protection authority decisions","privacy fines Europe","DPA decisions"],"temporalCoverage":"2018/2026-11-17","spatialCoverage":"Europe","dateModified":"2026-11-23","variableMeasured":["Fine amount in euro","Decision date","Country","Data protection authority","GDPR articles","Outcome","Sector"],"distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://finoprivacy.com/data/cases.json"}]},{"@type":"WebPage","@id":"https://finoprivacy.com/fines.html","url":"https://finoprivacy.com/fines.html","name":"GDPR fines and decisions","description":"Search 5,021 GDPR fines and decisions from 33 countries and read the GDPR with each article linked to the fines that cite it. Free, no sign-up.","mainEntity":{"@id":"https://finoprivacy.com/fines.html#dataset"}},{"@type":"Organization","@id":"https://finoprivacy.com/#org","name":"Fino","url":"https://finoprivacy.com/","logo":"https://finoprivacy.com/og/fino-logo.png"}]}</script>
 <!-- /seo -->
 </head>
 <body>
@@ -584,10 +584,17 @@ function parseHash(h) {
   for (const k in raw) {
     const v = safeDecode(raw[k]).trim().slice(0, 200);
     if (k === 'art' ? !/^\d{1,3}$/.test(v) : k === 'year' ? !/^\d{4}$/.test(v) : k === 'band' ? !BANDS.some(b => b[0] === v)
-      : k === 'sort' ? !SORTS.includes(v) : k === 'outcome' ? !OUTCOMES.some(o => o[0] === v) : k === 'topic' ? !TOPICS.some(x => x[0] === v) : false) { if (k === 'topic') st.badTopic = true; continue; }
+      : k === 'country' ? !COUNTRIES.some(x => x[0] === v) : k === 'sort' ? !SORTS.includes(v) : k === 'outcome' ? !OUTCOMES.some(o => o[0] === v) : k === 'topic' ? !TOPICS.some(x => x[0] === v) : false) { if (k === 'topic') st.badTopic = true; continue; }
     st[k] = v;
   }
   return st;
+}
+function queryToHash() {
+  if (!location.search) return '';
+  const sp = new URLSearchParams(location.search), next = { ...EMPTY, sort: 'new' };
+  let any = false;
+  for (const k of [...HASH_ORDER, 'sort']) { const v = sp.get(k); if (v !== null && v.trim()) { next[k] = v.trim(); any = true; } }
+  return any ? hashOf(parseHash(hashOf(next))) : '';
 }
 /* the address follows the list: replaceState, so the Back button is not filled with every letter typed */
 function syncHash() {
@@ -685,6 +692,10 @@ function renderBrowse() {
       </div>
     </form>
     <ul class="fchips" id="chips" aria-label="Chosen filters" hidden></ul>
+    <div class="sticky-chips" id="sticky-bar" aria-label="Filters" hidden>
+      <button type="button" class="fbtn" id="sb-fbtn" aria-expanded="false" aria-controls="fsheet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>Filters<span class="fn" id="sb-fn"></span></button>
+      <ul class="sb-list" id="sb-chips" aria-label="Chosen filters"></ul>
+    </div>
     <p class="vh" id="live" role="status"></p>
     <div class="tally" id="tally"></div>
     <div class="r-cols" aria-hidden="true"><span>Date</span><span>Decision</span><span>Country</span><span>Fine</span></div>
@@ -695,25 +706,38 @@ function renderBrowse() {
   bind('f-country', 'country'); bind('f-year', 'year'); bind('f-sector', 'sector'); bind('f-art', 'art'); bind('f-outcome', 'outcome');
   if ($('f-topic')) bind('f-topic', 'topic');
   /* a chip removes its filter; "Clear all" removes them all (the sort stays). A key press moves focus to the search box, a tap does not (the phone keyboard would open). */
-  $('chips').addEventListener('click', e => {
+  const onChip = e => {
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.k) state[b.dataset.k] = ''; else Object.assign(state, EMPTY);
     state.shown = 40; syncControls(); renderResults();
     if (e.detail === 0) $('q').focus();
-  });
+  };
+  $('chips').addEventListener('click', onChip);
+  if ($('sb-chips')) $('sb-chips').addEventListener('click', onChip);
   /* pointing at a row starts the fetch of the GDPR text, which a decision needs, so it is there by the time the row is opened */
   ['pointerdown', 'mouseover', 'focusin'].forEach(ev => $('results').addEventListener(ev, () => ensureGdpr(), { once: true, passive: true }));
   /* the summaries (a search covers them) are fetched when the search box is used */
   $('q').addEventListener('focus', () => loadSummaries(), { once: true });
   let t;
   const sheet = $('fsheet'), back = $('fback'), fbtn = $('fbtn');
-  const setSheet = open => {
+  let sheetTrigger = fbtn;
+  const setSheet = (open, from) => {
+    if (open && from) sheetTrigger = from;
     sheet.classList.toggle('open', open); back.hidden = !open; document.documentElement.classList.toggle('sheet-open', open);
     fbtn.setAttribute('aria-expanded', String(open));
-    if (open) $('fs-x').focus(); else if (document.activeElement && sheet.contains(document.activeElement)) fbtn.focus();
+    if ($('sb-fbtn')) $('sb-fbtn').setAttribute('aria-expanded', String(open));
+    if (open) $('fs-x').focus(); else if (document.activeElement && sheet.contains(document.activeElement)) (sheetTrigger || fbtn).focus();
   };
-  if (matchMedia('(max-width: 760px)').matches) $('q').placeholder = 'Company or keyword';   // the long hint does not fit beside the Filters button
-  fbtn.addEventListener('click', () => setSheet(true));
+  if (matchMedia('(max-width: 760px)').matches) $('q').placeholder = 'Search decisions';   // the long hint does not fit beside the Filters button
+  fbtn.addEventListener('click', () => setSheet(true, fbtn));
+  if ($('sb-fbtn')) $('sb-fbtn').addEventListener('click', () => setSheet(true, $('sb-fbtn')));
+  const sbar = $('sticky-bar');
+  if (sbar && typeof IntersectionObserver !== 'undefined') {
+    const mqMob = matchMedia('(max-width: 760px)'); let out = false;
+    const syncSticky = () => { sbar.hidden = !(mqMob.matches && out); };
+    new IntersectionObserver(es => { out = !es[0].isIntersecting && es[0].boundingClientRect.top < 80; syncSticky(); }, { rootMargin: '-64px 0px 0px 0px', threshold: 0 }).observe($('finder'));
+    if (mqMob.addEventListener) mqMob.addEventListener('change', syncSticky);
+  }
   [$('fs-x'), $('fs-go'), back].forEach(el => el.addEventListener('click', () => setSheet(false)));
   sheet.addEventListener('keydown', e => { if (e.key === 'Escape') setSheet(false); });
   matchMedia('(min-width: 761px)').addEventListener('change', e => { if (e.matches) setSheet(false); });
@@ -746,6 +770,7 @@ function renderResults() {
   if ($('fn')) {
     const nf = ['country', 'year', 'sector', 'art', 'outcome', 'band', 'topic'].filter(k => state[k]).length;
     $('fn').textContent = nf ? String(nf) : '';
+    if ($('sb-fn')) $('sb-fn').textContent = nf ? String(nf) : '';
     $('fs-go').textContent = searching ? 'Searching\u2026' : list.length ? `Show ${num(list.length)} ${list.length === 1 ? 'decision' : 'decisions'}` : 'Nothing matches yet';
   }
   const active = state.org || state.group || state.reg;   // a company, group or regulator list: its own chip is in the chips, and there is no country link
@@ -753,6 +778,7 @@ function renderResults() {
   $('chips').hidden = !chips.length;
   $('chips').innerHTML = chips.map(c => `<li><button type="button" class="fchip" data-k="${c.k}" aria-label="Remove filter: ${esc(c.aria)}"><span class="k">${esc(c.kind)}</span><span class="v">${esc(c.text)}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></li>`).join('')
     + (chips.length > 1 ? '<li><button type="button" class="linkbtn" id="clear-all">Clear all</button></li>' : '');
+  if ($('sb-chips')) $('sb-chips').innerHTML = $('chips').innerHTML;
   /* the selection as a facts row (layout v2): how many, how much, the typical and the biggest fine */
   const cells = searching ? [['Decisions that match', '<b>Searching&hellip;</b>']] : [[filtered ? (list.length === 1 ? 'Decision that matches' : 'Decisions that match') + nWord : 'Decisions', `<b${flash ? ' class="flash"' : ''}>${num(list.length)}</b>`],
     ...(fines.length ? [['In fines', `${converted ? '≈ ' : ''}${bigEur(total)}<small>in ${num(fines.length)} ${fines.length === 1 ? 'fine' : 'fines'}</small>`],
@@ -764,7 +790,7 @@ function renderResults() {
     ${searching ? '<p class="legend">Searching the summaries too, one moment&hellip;</p>' : ''}
     ${namesOnly ? '<p class="legend">The summaries could not be loaded, so this search looks at names, regulators and topics only, and the count is for those.</p>' : ''}
     <div class="r-tools">
-      ${state.country && !active ? `<p class="active"><a class="country-go" href="${countryUrl(state.country)}">${esc(state.country)}: regulators, figures and latest decisions &rarr;</a></p>` : ''}
+      ${state.country && !active ? `<p class="active"><a class="country-go" href="${esc(countryUrl(state.country))}">${esc(state.country)}: regulators, figures and latest decisions &rarr;</a></p>` : ''}
       <div class="right">
         <label for="sort" class="legend">Sort</label>
         <select id="sort">${options([['new', 'Newest first'], ['old', 'Oldest first'], ['big', 'Biggest fine'], ['small', 'Smallest fine']], state.sort, '').replace('<option value=""></option>', '')}</select>
@@ -1008,7 +1034,7 @@ const isOpinion = c => c.src_kind === 'the regulator’s opinion';
 /* an EDPB binding decision (source_kinds.csv: the Board’s binding decision; Release 23, ruling R1): the Board decides a dispute between national authorities and sets no fine; its title, citation and credit say "binding decision of the Board" */
 const isBoard = c => c.src_kind === 'the Board’s binding decision';
 const srcKindLabel = c => c.src_kind && !['gone', 'wrong', 'homepage', 'refused', 'press release'].includes(c.src_kind) && !ownThirdParty(c) && !c.src_report && !c.own_dateflag ? c.src_kind[0].toUpperCase() + c.src_kind.slice(1) : '';
-const sourceLabel = c => removalNotice(c) ? 'The regulator’s removal notice' : srcKindLabel(c) ? srcKindLabel(c) : !c.own && (c.src_kind === 'press release' || (c.cred || '').startsWith('fino_new:press release')) ? 'The regulator’s press release' : c.src_report === 'edpb' ? 'The EDPB’s annual report' + (/^https?:\/\/web\.archive\.org\//.test(c.source_url || '') ? ' (Internet Archive copy)' : '') : !c.own && (c.own_dateflag === 'yearreport' || c.src_report) ? 'The regulator’s annual report' + (/^https?:\/\/web\.archive\.org\//.test(c.source_url || '') ? ' (Internet Archive copy)' : '') : ownThirdParty(c) ? (c.own_kind === 'news report' ? 'News report' : 'Law firm article') + (c.own_outlet ? ` (${c.own_outlet})` : '') : 'The regulator’s ' + ({ 'press release': 'press release', 'notice of intended decision': 'notice of intended decision', summary: 'summary', 'annual report': 'annual report' }[c.own_kind] || (!c.own_kind && c.own_dateflag === 'announced' ? 'announcement' : 'decision'));
+const sourceLabel = c => removalNotice(c) ? 'The regulator’s removal notice' : c.own_kind === 'court ruling' ? 'The court’s ruling' : srcKindLabel(c) ? srcKindLabel(c) : !c.own && (c.src_kind === 'press release' || (c.cred || '').startsWith('fino_new:press release')) ? 'The regulator’s press release' : c.src_report === 'edpb' ? 'The EDPB’s annual report' + (/^https?:\/\/web\.archive\.org\//.test(c.source_url || '') ? ' (Internet Archive copy)' : '') : !c.own && (c.own_dateflag === 'yearreport' || c.src_report) ? 'The regulator’s annual report' + (/^https?:\/\/web\.archive\.org\//.test(c.source_url || '') ? ' (Internet Archive copy)' : '') : ownThirdParty(c) ? (c.own_kind === 'news report' ? 'News report' : 'Law firm article') + (c.own_outlet ? ` (${c.own_outlet})` : '') : 'The regulator’s ' + ({ 'press release': 'press release', 'notice of intended decision': 'notice of intended decision', summary: 'summary', 'annual report': 'annual report' }[c.own_kind] || (!c.own_kind && c.own_dateflag === 'announced' ? 'announcement' : 'decision'));
 /* How much of the document was read (pipeline/fino.py read_scope): own_scope is 'part' (parts of it), 'list' (one line of the regulator's list of sanctions) or 'whole' (read in full again after an excerpt); empty = all of it.
    A page is only ever credited with 'word for word against it' for the text that was really read. own_note: a sentence added by pipeline/own_corrections.csv (credit_note). */
 function ownCredit(c) {
@@ -1021,8 +1047,8 @@ function ownCredit0(c) {
     if (c.own_scope === 'part') return `Summary by Fino, read in parts of ${esc(thirdPartyDoc(c))}, not in the regulator&rsquo;s own document. Every fact here was checked word for word against those parts${day}.${note}`;
     return `Summary by Fino, read in ${esc(thirdPartyDoc(c))}, not in the regulator&rsquo;s own document. Every fact here was checked word for word against that ${noun}${day}.${note}`;
   }
-  const doc = { decision: 'decision', 'notice of intended decision': 'notice of intended decision', 'press release': 'press release', summary: 'official summary', 'annual report': 'annual report', 'court ruling': 'court ruling', opinion: 'opinion', 'binding decision': 'binding decision' }[c.own_kind] || 'document';
-  const whose = c.own_kind === 'binding decision' ? 'the Board&rsquo;s' : 'the regulator&rsquo;s';   /* Release 23: a binding decision is the Board's, not a national regulator's */
+  const doc = { decision: 'decision', 'notice of intended decision': 'notice of intended decision', 'press release': 'press release', summary: 'official summary', 'annual report': 'annual report', 'court ruling': 'ruling', opinion: 'opinion', 'binding decision': 'binding decision' }[c.own_kind] || 'document';
+  const whose = c.own_kind === 'binding decision' ? 'the Board&rsquo;s' : c.own_kind === 'court ruling' ? 'the court&rsquo;s' : 'the regulator&rsquo;s';   /* Release 23: a binding decision is the Board's, not a national regulator's; a ruling is the court's */
   const except = (dateUnstated(c) && c.decision_date) || c.own_datesrc ? ', except the decision date' : '';   /* a date that is not the document's (Fino's other data, or the regulator's own list) is not part of what was checked against it */
   if (c.src_report === 'edpb') {   /* read in the EDPB's annual report, which reports a national regulator's decision: not the regulator's own document (src_report, from annual_reports.csv) */
     if (c.own_scope === 'part') return `Summary by Fino, read in parts of the EDPB&rsquo;s annual report, not in the regulator&rsquo;s own document. Every fact here was checked word for word against those parts${day}${except}.${note}`;
@@ -1038,7 +1064,7 @@ function ownReadLine(c) {
   return ownReadLine0(c) + (c.own_datesrc ? ` ${dateListText(c)}` : '');
 }
 function ownReadLine0(c) {
-  const doc = ownThirdParty(c) ? `${thirdPartyDoc(c)}, not in the regulator’s own document,` : c.src_report === 'edpb' ? 'the EDPB’s annual report, not in the regulator’s own document,' : `the regulator’s ${c.own_kind}`;
+  const doc = ownThirdParty(c) ? `${thirdPartyDoc(c)}, not in the regulator’s own document,` : c.src_report === 'edpb' ? 'the EDPB’s annual report, not in the regulator’s own document,' : c.own_kind === 'court ruling' ? 'the court’s ruling' : c.own_kind === 'binding decision' && isBoard(c) ? 'the EDPB’s binding decision' : `the regulator’s ${c.own_kind}`;
   const how = c.own_scope === 'part' ? 'every fact on this page was checked word for word against those parts' : c.own_scope === 'list' ? 'every fact on this page was checked word for word against that entry' : c.own_scope === 'whole' ? 'checked against the whole text' : 'every fact on this page was checked word for word against it';
   return `Read by Fino in ${c.own_scope === 'part' ? 'parts of ' : ''}${doc} on ${c.own_date}; ${how}${(dateUnstated(c) && c.decision_date) || c.own_datesrc ? ', except the decision date' : ''}.${c.own_note ? ` ${c.own_note}` : ''}`;
 }
@@ -1106,15 +1132,29 @@ function groupBlock(c) {
 }
 /* A numbered section: the number and label on the left, the content on the right (layout v2) */
 const secRow = (n, id, title, body, cls = '') => `<section class="sec-row${cls ? ' ' + cls : ''}" aria-labelledby="s-${id}"><div class="sec-lbl"><span class="sec-n" aria-hidden="true">${String(n).padStart(2, '0')}</span><h2 id="s-${id}">${title}</h2></div><div class="sec-body${cls.includes('rel-row') ? ' wide' : ''}">${body}</div></section>`;
+const DOC_WORD = { 'press release': 'the press release', 'annual report': 'the annual report', summary: 'the regulator’s summary', 'court ruling': 'the court ruling', 'notice of intended decision': 'the notice of intended decision' };
+function readStamp(c) {
+  if (!c.own) {   /* no recorded reading: say whose summary the page shows, if any; never 'Read in the original' (Controller, 1 Dec 2026) */
+    const by = String(c.summary_by || '');   /* empty = no summary; known before the summaries are fetched */
+    return [!by ? 'Not read yet' : /^fino_(new|rel):/.test(by) ? 'Summary by Fino' : 'Summary only', 'plain'];
+  }
+  if (ownThirdParty(c)) return [`Read in a ${c.own_kind}`, 'plain'];
+  if (c.src_report === 'edpb') return ['Read in the EDPB’s annual report', 'plain'];
+  if (c.own_scope === 'list') return ['Read in the regulator’s list', 'ok'];
+  const doc = c.own_kind === 'decision' ? '' : DOC_WORD[c.own_kind] || `the ${c.own_kind}`;
+  return [doc ? `Read in ${doc}` : 'Read in the original', 'ok'];   /* a document read only in parts is stamped as read (Lorenzo, 30 Nov 2026; it will be read in full later): the credit under the summary says which parts */
+}
 function renderDecision(c) {
   const d = when(c.decision_date, c.date_precision), f = fineInfo(c), sims = similar(c), p = party(c);
   const pill = f.status ? `<span class="pill ok">${esc(f.status)}</span>`
     : f.early ? `<span class="pill ok">${redLabel(c)}</span>`
     : c.best_outcome && c.best_outcome !== 'Fine issued' && !isOpinion(c) ? `<span class="pill ${outcomeKind(c.best_outcome)}">${esc(c.best_outcome)}</span>` : '';   /* an opinion has no outcome: the raw label ("Other Outcome", "n/a") is not shown (Release 23) */
   const after = c.status_note ? `${esc(c.status_note).replace(/\b((?:20\d\d|ND)\/[A-Z]{2}\/\d{3})\b/g, (m) => BY_SLUG.has(slug(m)) ? `<a href="#d-${slug(m)}">${m}</a>` : m)}${c.status_source ? ` <a href="${esc(c.status_source)}" target="_blank" rel="noopener">Source &rarr;</a>` : ''}` : '';
+  const [rsWord, rsKind] = readStamp(c);
   const facts = [['Country', c.country ? `<a href="${countryUrl(c.country)}">${flag(c)}${esc(c.country)}</a>` : 'Not given'],
     [dateLabel(c), `${esc(d.main)}${d.note ? `<small>${esc(d.note)}</small>` : ''}${dateUnstated(c) ? `<small>${esc(dateUnstatedNote(c))}</small>` : ''}${dateUndated(c) ? `<small>${esc(DATE_UNDATED)}</small>` : ''}${dateListNote(c) ? `<small>${esc(dateListNote(c))}</small>` : ''}`],
-    c.sector_tag ? ['Sector', esc(c.sector_tag)] : null, [isCourt(c) ? 'Court' : 'Regulator', esc(authority(c.authority))]].filter(Boolean);
+    c.sector_tag ? ['Sector', esc(c.sector_tag)] : null, [isCourt(c) ? 'Court' : 'Regulator', esc(authority(c.authority))],
+    ['Source', `<span class="stamp ${rsKind}">${esc(rsWord)}</span>`]].filter(Boolean);
   /* the similar decisions are a block of their own only when there is something beside them; alone they are the section, with its one heading */
   const simList = sims.length ? `<ul class="sim">${sims.map(s => `<li><a href="#d-${slug(s.pharos_id)}"><b>${pHtml(party(s))}</b><span>${[s.year || 'No date', s.fine_eur ? moneyS(s) : simNoAmount(s), artsTxt(s.arts.slice(0, 3))].filter(Boolean).join(' · ')}</span></a></li>`).join('')}</ul>` : '';
   const others = [explainedBlock(EX_BY_CASE.get(c.pharos_id)), companyBlock(c), groupBlock(c)].filter(Boolean);
@@ -1688,7 +1728,8 @@ function route() {
   document.startViewTransition(() => { draw(); if (!to) mark(true); }).finished.finally(() => mark(false));
 }
 function draw() {
-  const h = location.hash.slice(1) || 'fines';
+  let h = location.hash.slice(1) || 'fines';
+  if (h === 'fines' && location.search) { const qh = queryToHash(); if (qh && qh !== 'fines') { h = qh; history.replaceState(null, '', location.pathname + '#' + qh); } }
   let m;
   const wasBrowse = lastView === 'fines';
   if (wasBrowse) state.scroll = window.scrollY;
@@ -1808,6 +1849,6 @@ function loadSummaries() {
   }
 })();
 </script>
-<script src="/assets/find.js?v=fa77cf47b19b" defer></script>
+<script src="/assets/find.js?v=bcbec05db6a6" defer></script>
 </body>
 </html>

@@ -378,7 +378,11 @@
         const word = node.splitText(m.index), after = word.splitText(m[1].length);
         const b = document.createElement('button');
         b.type = 'button'; b.className = 'def'; b.dataset.def = t[0]; b.setAttribute('aria-expanded', 'false'); b.textContent = word.data;
-        word.replaceWith(b); node = after;
+        const pm = after.data.match(/^[.,;:!?)\]]+/);
+        if (pm) {
+          const rest = after.splitText(pm[0].length), w = document.createElement('span');
+          w.className = 'def-p'; word.replaceWith(w); w.append(b, after); node = rest;
+        } else { word.replaceWith(b); node = after; }
       }
     }
     if (!count) return;

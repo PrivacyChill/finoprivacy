@@ -76,8 +76,10 @@
 @media (prefers-reduced-motion: reduce) { .find-dlg[open] { animation: none; } }
 
 /* ---------- Click-to-define: a dotted word opens a small card (a sheet from the bottom on a phone) ---------- */
-button.def { font: inherit; color: inherit; text-align: inherit; background: none; border: 0; padding: 0; cursor: help; text-decoration: underline dotted; text-decoration-thickness: 1.5px;
+button.def { display: inline; white-space: normal; font: inherit; color: inherit; text-align: inherit; background: none; border: 0; padding: 0; cursor: help; text-decoration: underline dotted; text-decoration-thickness: 1.5px;
   text-underline-offset: 3px; text-decoration-color: var(--muted); }
+.def-p { white-space: nowrap; }
+.def-p > button.def { white-space: normal; }
 button.def:hover, button.def[aria-expanded="true"] { text-decoration-color: var(--accent); text-decoration-style: solid; }
 .def-card { position: absolute; z-index: 50; width: min(360px, calc(100vw - 24px)); padding: 14px 16px 12px; border: 2px solid var(--latte-ink); border-radius: 16px;
   background: var(--latte); color: var(--latte-ink); box-shadow: 5px 5px 0 var(--pink); color-scheme: light; font-size: 0.95rem; line-height: 1.45; }
@@ -90,6 +92,10 @@ button.def:hover, button.def[aria-expanded="true"] { text-decoration-color: var(
 @media (max-width: 600px) {
   .def-card { position: fixed; left: 0 !important; right: 0; top: auto !important; bottom: 0; width: auto; border-radius: 20px 20px 0 0; border-width: 2px 0 0;
     box-shadow: 0 -10px 30px rgba(0, 0, 0, .25); padding: 18px 20px calc(18px + env(safe-area-inset-bottom, 0px)); animation: sheet-in var(--mid) var(--enter) both; }
+}
+@media (max-width: 760px) {
+  button.def { padding-block: 13px; margin-block: -13px; }
+  .def-card .def-close { width: 44px; height: 44px; top: 4px; right: 4px; }
 }
 @keyframes sheet-in { from { transform: translateY(30px); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .def-card { animation: none !important; } }
@@ -247,7 +253,7 @@ footer .foot-in:focus-visible { outline: 3px solid currentColor; outline-offset:
   .top.has-menu .wrap > .ai-btn { order: 2; margin: 0 0 0 auto; }
   .top.has-menu .wrap > .ai-btn ~ .find-btn, .top.has-menu .wrap > .ai-btn ~ .mode { margin: 0; }
 }
-@media (min-width: 391px) and (max-width: 760px) { .ai-btn .ai-full { display: inline; } .ai-btn .ai-short { display: none; } }
+@media (min-width: 440px) and (max-width: 760px) { .ai-btn .ai-full { display: inline; } .ai-btn .ai-short { display: none; } }
 @media (max-width: 340px) { .ai-btn { width: 44px; padding: 0; justify-content: center; } .ai-btn .ai-short { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } .ai-btn svg { width: 20px; height: 20px; } }
 @media (prefers-reduced-motion: reduce) { .ai-btn { transition: none; } .ai-btn:active { scale: none; } }
 
