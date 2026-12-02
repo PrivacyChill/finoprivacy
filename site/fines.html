@@ -1164,7 +1164,7 @@ function renderDecision(c) {
   const record = `<dl class="record">
       ${after ? `<div class="wide"><dt>What happened next</dt><dd>${after}</dd></div>` : ''}
       ${reducedNote(c) ? `<div class="wide"><dt>${redLabel(c)}</dt><dd>${esc(reducedNote(c))}</dd></div>` : ''}
-      <div><dt>Regulator&rsquo;s reference</dt><dd class="mono">${esc(c.ref || 'Not recorded')}</dd></div>
+      <div><dt>${courtOf(c) ? 'Court&rsquo;s case number' : 'Regulator&rsquo;s reference'}</dt><dd class="mono">${esc(c.ref || 'Not recorded')}</dd></div>
       <div><dt>Fino case number</dt><dd class="mono">${esc(c.pharos_id)}</dd></div>
     </dl>
     <div class="record-actions">
@@ -1252,16 +1252,21 @@ const wordingTags = c => [removalNotice(c) ? 'removal-notice' : '', isOpinion(c)
 /* Danish fines (and the fine notice of 2022/DK/004): the Danish DPA cannot fine, it reports to the police and recommends an amount; a court or a fine notice sets it. The citation says who set the amount
    (Controller, 14 Nov 2026: 'Danish Data Protection Agency decision ... fine of DKK ...' read as if the DPA had imposed it). [kind of the page, what set the amount]; test: pipeline/dk_cite_test.py */
 const SET_BY = {'2019/DK/001': ["referral", "fined DKK 250,000 by the High Court (landsretten), increased on appeal"], '2020/DK/002': ["referral", "fined DKK 1,000,000 by the Eastern High Court (Østre Landsret) on 20 September 2023, on appeal"], '2020/DK/003': ["referral", "fined DKK 50,000 by the district court (byretten)"], '2020/DK/006': ["referral", "fined DKK 50,000 by the district court (byretten) on 12 September 2022"], '2021/DK/001': ["referral", "settled with a fine notice (bødeforelæg) of DKK 150,000 on 18 March 2024"], '2021/DK/002': ["referral", "fined DKK 50,000 by the district court (byretten), upheld by the High Court (landsretten)"], '2021/DK/003': ["referral", "fined DKK 75,000 by the district court (byretten)"], '2021/DK/005': ["referral", "fined DKK 75,000 by the district court (byretten)"], '2021/DK/006': ["referral", "fined DKK 300,000 by the district court (byretten)"], '2021/DK/007': ["referral", "fined DKK 500,000 by the Western High Court (Vestre Landsret) on 23 March 2026"], '2021/DK/008': ["referral", "fined DKK 400,000 by the district court (byretten); appealed"], '2021/DK/009': ["referral", "fined DKK 100,000 by the district court (byretten)"], '2021/DK/010': ["referral", "fined DKK 100,000 by the High Court (landsretten), increased on appeal"], '2022/DK/002': ["referral", "settled with a fine notice (bødeforelæg) of DKK 50,000 on 17 November 2023"], '2022/DK/004': ["referral", "settled with a fine notice (bødeforelæg) on 14 April 2026; amount not published"], '2022/DK/005': ["referral", "settled with a fine notice (bødeforelæg) of DKK 100,000 on 20 September 2022"], '2022/DK/007': ["referral", "settled with a fine notice (bødeforelæg) of DKK 50,000 on 26 April 2024"], '2024/DK/002': ["page", "fined DKK 40,000 by a court on 12 November 2024"], '2024/DK/003': ["referral", "agreed to pay a fine of DKK 200,000 in the district court (byretten)"], '2025/DK/001': ["news item", "fined DKK 1,500,000 by the Western High Court (Vestre Landsret), increased on appeal"]};
+/* A page whose document is a court's ruling, not the regulator's decision (own_kind 'court ruling'): the citation names the court and the ruling, and the reference is the court's case number.
+   Only the rulings listed here (the court's name is not in the data); test: pipeline/rel29_source_test.py */
+const COURT_OF = {'2023/NO/013': 'Oslo District Court (Oslo tingrett)'};
+const courtOf = c => c.own_kind === 'court ruling' ? COURT_OF[c.pharos_id] || '' : '';
 function citation(c) {
   const d = when(c.decision_date, c.date_precision), f = fineInfo(c);
   if (SET_BY[c.pharos_id]) { const [kind, how] = SET_BY[c.pharos_id]; return `${c.authority ? authority(c.authority) + ' ' : ''}${kind} of ${d.main}${c.controller ? ` (${c.controller})` : ''}; ${how}. Fino case ${c.pharos_id}, ${SITE}/decisions/${slug(c.pharos_id)}.html, accessed ${today()}.`; }   /* who set the amount: SET_BY */
   /* a date that is not the decision's own is cited as what it is: 'press release of ...', 'decision as reported by eldiario.es on ...' */
-  const kind = isOpinion(c) ? 'opinion' : isBoard(c) ? (/^urgent\b/i.test(c.ref || '') ? 'urgent binding decision' : 'binding decision') : c.own_dateflag === 'announced' ? ({ 'press release': 'press release', summary: 'official summary', 'annual report': 'annual report' }[c.own_kind] || (c.own_kind ? 'decision' : 'announcement')) : 'decision';
+  const court = courtOf(c);
+  const kind = court ? 'ruling' : isOpinion(c) ? 'opinion' : isBoard(c) ? (/^urgent\b/i.test(c.ref || '') ? 'urgent binding decision' : 'binding decision') : c.own_dateflag === 'announced' ? ({ 'press release': 'press release', summary: 'official summary', 'annual report': 'annual report' }[c.own_kind] || (c.own_kind ? 'decision' : 'announcement')) : 'decision';
   const has = d.main !== 'Date not published';
   const when_ = !has ? '' : ({ reported: `as reported${c.own_outlet ? ` by ${c.own_outlet}` : ''} on ${d.main}`, notified: `notified on ${d.main}`,
     investigation: `(investigation finished ${d.main})`, closed: `closed in ${d.main}`, act: `(act dated ${d.main})`, yearreport: `in the annual report for ${d.main}` })[c.own_dateflag] || `of ${d.main}`;
   const ref = citeRef(c, kind);
-  const parts = [c.authority ? authority(c.authority) : '', ref ? `${kind} ${ref}` : kind, when_].filter(Boolean).join(' ');   /* no regulator given: none is cited (not 'Not given decision ...') */
+  const parts = [court || (c.authority ? authority(c.authority) : ''), ref ? `${kind} ${ref}` : kind, when_].filter(Boolean).join(' ');   /* no regulator given: none is cited (not 'Not given decision ...') */
   const who = c.controller ? ` (${c.controller})` : '';
   /* cite the fine the decision imposed, then what a later ruling or objection did to it */
   if (c.status === 'reopened') { const f = fineInfo(c); return `${parts}${who}, ${f.title}. Fino case ${c.pharos_id}, ${SITE}/decisions/${slug(c.pharos_id)}.html, accessed ${today()}.`; }
@@ -1633,7 +1638,7 @@ function sheet(c) {
   const facts = [
     [isCourt(c) ? 'Court' : 'Regulator', authority(c.authority)], [dateLabel(c), d.main + (d.note ? ` (${d.note.toLowerCase()})` : '') + (dateUnstated(c) ? `. ${dateUnstatedNote(c)}` : '') + (dateUndated(c) ? `. ${DATE_UNDATED}` : '') + (dateListNote(c) ? `. ${dateListNote(c)}` : '')],
     ['Country', c.country || 'Not given'], ['Sector', c.sector_tag || 'Not given'],
-    ['Regulator’s reference', c.ref || 'Not recorded'], ['What it was about', c.violation_type || c.categories || 'Not given']
+    [courtOf(c) ? 'Court’s case number' : 'Regulator’s reference', c.ref || 'Not recorded'], ['What it was about', c.violation_type || c.categories || 'Not given']
   ];
   const arts = [...new Set(artList(c.articles).map(artNo))].sort((a, b) => a - b);
   const summary = !include.summary ? '' : `<h3>What happened</h3>${c.summary

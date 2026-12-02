@@ -3,8 +3,8 @@
   "name": "Fino corrections",
   "purpose": "Corrections recorded since 5 November 2026, so a reader can see what changed and why. The list says nothing about errors that have not been found or recorded. The Fino connector's corrections() tool returns this list unchanged.",
   "version": 2,
-  "updated": "2026-12-01",
-  "status": "1079 corrections are recorded. The list shows only the errors Fino found or was told about, so a page that is not on it is not proven correct: write to hello@finoprivacy.com and quote the decision number.",
+  "updated": "2026-12-02",
+  "status": "1082 corrections are recorded. The list shows only the errors Fino found or was told about, so a page that is not on it is not proven correct: write to hello@finoprivacy.com and quote the decision number.",
   "fields": {
    "id": "Running number, C-0001 and up",
    "date": "Day the correction went live (YYYY-MM-DD)",
@@ -11849,7 +11849,7 @@
    "fino_id": "2023/PL/010",
    "page_url": "https://finoprivacy.com/decisions/2023-PL-010.html",
    "what_was_wrong": "The same decision stood on Fino twice: this page (2023/PL/010) and 2023/PL/002 (reference DKN.5131.55.2022). The Personal Data Protection Office’s news item of 23 November 2023, which the page of 2023/PL/010 linked, links that decision and gives the same fine (PLN 103,752). The page of 2023/PL/010 showed the party \"Link4 Towarzystwo Ubezpieczeń S. A.\", the date line \"Decided 8 October 2023\", the fine \"€24,000\", no court stage, and said \"Nobody has summarised this decision yet\".",
-   "what_it_says_now": "2023/PL/010 is no longer a separate decision: it forwards to 2023/PL/002, which keeps the record, with the fine \"PLN 103,752\", the court stage \"Annulled by a court (not final)\" and Fino’s own summary of the decision. The old page named the company; the page that is kept says \"Company (insurance)\", as the published decision hides the name. The page that is kept says \"Decided 18 October 2023\", the day the decision itself gives; the day on the old page came from the tracker. The fine is counted once: the €24,000 that the old page carried leaves the totals, and the fine of 2023/PL/002 stays.",
+   "what_it_says_now": "2023/PL/010 is no longer a separate decision: it forwards to 2023/PL/002, which keeps the record, with the fine \"PLN 103,752\", the court stage \"Annulled by a court (not final)\" and Fino’s own summary of the decision. The old page named the company; the page that is kept says \"Company (insurance)\", as the published decision hides the name. The page that is kept says \"Decided 18 October 2023\", the day the decision itself gives; the day on the old page came from the tracker. The fine is counted once: the €24,000 that the old page carried leaves the totals, and the fine of 2023/PL/002 stays. Corrected on 2 Dec 2026: the page of 2023/PL/002 now names the company, Link4 Towarzystwo Ubezpieczeń S.A., from the UODO news item of 23 November 2023 (see the entry for 2023/PL/002 of 2 Dec 2026); the sentence above that the page that is kept says \"Company (insurance)\" no longer holds.",
    "evidence_url": "https://uodo.gov.pl/pl/138/2916",
    "reported_by": "Fino check",
    "credit": null
@@ -11883,6 +11883,39 @@
    "page_url": "https://finoprivacy.com/fines.html",
    "what_was_wrong": "The \"Related decisions\" section of 28 other pages (2019/FR/003, 2019/GB/001, 2019/PL/002, 2019/PL/004, 2020/GB/007, 2021/FR/011, 2021/PL/010, 2021/PL/013, 2022/FR/007, 2022/GB/001, 2022/GB/003, 2022/PL/003, 2022/PL/021, 2023/FR/001, 2023/FR/010, 2023/IT/059, 2023/PL/016, 2024/ES/041, 2024/FR/017, 2024/FR/018, 2024/FR/023, 2024/PL/011, 2024/PL/017, 2024/PL/018, 2025/ES/174, 2026/PL/026, 2026/PL/030, 2026/PL/035) showed decisions as they stood before this release. For example, 4 of them (2023/IT/059, 2024/ES/041, 2024/PL/018, 2025/ES/174) gave a total of \"€447,000\" for Santander Bank Polska S.A., and lists offered 2023/PL/010 or 2022/PL/014 as decisions of their own.",
    "what_it_says_now": "The lists now follow the data of this release. The Santander Bank Polska S.A. total is \"€450,663\" (it includes an estimate in euro of a fine set in zloty). Fines set in another currency show their new euro estimate, marked \"≈\" where the list marks estimates; amounts, party names and the order of articles follow the pages they point to; the two folded pages are no longer offered, and where a decision leaves a list the next most similar one takes its place. Nothing else on these pages changes, apart from the size comparison.",
+   "evidence_url": "https://finoprivacy.com/fines.html",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1080",
+   "date": "2026-12-02",
+   "fino_id": "2023/PL/002",
+   "page_url": "https://finoprivacy.com/decisions/2023-PL-002.html",
+   "what_was_wrong": "The page of 2023/PL/002 showed the party \"Company (insurance)\", although the Personal Data Protection Office’s news item of 23 November 2023 about this decision names the company. The published decision hides the name; the news item is the Office’s own page about the same decision (the page of 2023/PL/010, merged into this one in Release 27, linked it).",
+   "what_it_says_now": "The party is now \"Link4 Towarzystwo Ubezpieczeń S.A.\", a company (not a sole trader), also on the Poland country page. The credit line also says: The company’s name comes from the UODO news item of 23 November 2023 about this decision, not from the published decision, which hides it (see Sources). Under \"Sources and record\" the page now also links: UODO news item that names the company (https://uodo.gov.pl/pl/138/2916). The title was \"Annulled by a court (not final): GDPR fine of PLN 103,752, Company (insurance) (Poland, 2023) · Fino\"; it is now \"Annulled by a court (not final): GDPR fine of PLN 103,752, Link4 Towarzystwo Ubezpieczeń S.A. (Poland, 2023) · Fino\". The summary, the date, the fine, the rules and the court stage are unchanged.",
+   "evidence_url": "https://uodo.gov.pl/pl/138/2916",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1081",
+   "date": "2026-12-02",
+   "fino_id": "2023/NO/013",
+   "page_url": "https://finoprivacy.com/decisions/2023-NO-013.html",
+   "what_was_wrong": "The page of 2023/NO/013 labelled the Oslo District Court’s case numbers \"Regulator’s reference\", and its \"Copy citation\" text read \"Norwegian Data Protection Authority decision 23-114365TVI-TOSL/08 and 23-114359TVI-TOSL/08 of 6 September 2023 (Meta). Fino case 2023/NO/013, finoprivacy.com/decisions/2023-NO-013.html\", although the document is the Oslo District Court’s ruling on the Norwegian Data Protection Authority’s urgent order, not a decision of the Authority.",
+   "what_it_says_now": "The label is now \"Court’s case number\", and the \"Copy citation\" text reads \"Oslo District Court (Oslo tingrett) ruling 23-114365TVI-TOSL/08 and 23-114359TVI-TOSL/08 of 6 September 2023 (Meta). Fino case 2023/NO/013, finoprivacy.com/decisions/2023-NO-013.html\". The same two changes apply to the sheet of this decision on the fines page. The summary, the date and the rest of the page are unchanged; no other decision’s label or citation changes.",
+   "evidence_url": "https://www.datatilsynet.no/contentassets/4096b3bd53094eb5bf2c184bd6ae4aef/avgjorelse-i-oslo-tingrett-060923.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1082",
+   "date": "2026-12-02",
+   "fino_id": null,
+   "page_url": "https://finoprivacy.com/fines.html",
+   "what_was_wrong": "The breadcrumb data of 127 pages that the site does not headline as a GDPR fine (pages under a law other than the GDPR, such as the UK Freedom of Information and e-privacy (PECR) pages; pages that mix GDPR articles with other law; and pages whose source does not say which law the fine was imposed under: 2019/DE/018, 2019/GB/002, 2019/GB/003, 2019/GB/004, 2019/GB/005, 2019/GB/006, 2019/GB/007, 2019/GR/011, 2019/NL/003, 2019/RO/023, 2020/CY/003, 2020/CY/004, 2020/EE/009, 2020/EE/010, 2020/ES/080, 2020/FR/013, 2020/GB/004, 2020/GB/005, 2020/GB/006, 2020/GB/009, 2020/GB/010, 2020/GB/011, 2020/GB/012, 2020/GB/013, 2020/GB/014, 2020/GB/015, 2020/GB/016, 2020/GB/017, 2020/GB/018, 2020/GB/019, 2020/GB/020, 2020/GB/021, 2020/GR/009, 2020/GR/024, 2020/IM/001, 2020/IM/002, 2020/IT/012, 2020/IT/026, 2020/IT/032, 2020/RO/023, 2021/ES/157, 2021/FR/025, 2021/FR/027, 2021/GB/004, 2021/GB/005, 2021/GB/007, 2021/GB/009, 2021/GB/010, 2021/GB/011, 2021/GB/014, 2021/GB/016, 2021/GB/017, 2021/GB/018, 2021/GB/020, 2021/GB/023, 2021/GB/024, 2021/GB/025, 2021/GB/026, 2021/GB/028, 2021/GB/029, 2021/GB/030, 2021/GB/032, 2021/GB/033, 2021/IE/005, 2021/IT/031, 2021/NO/002, 2021/RO/029, 2021/SE/009, 2022/ES/226, 2022/FR/020, 2022/GB/007, 2022/GB/009, 2022/GB/010, 2022/GB/013, 2022/GR/035, 2022/GR/036, 2022/HR/001, 2022/HR/002, 2022/HR/003, 2022/HR/004, 2022/HR/005, 2022/HR/006, 2022/HR/007, 2022/HR/008, 2022/HR/009, 2022/HR/010, 2022/IM/001, 2023/FR/010, 2023/FR/021, 2023/GB/007, 2023/IT/021, 2023/IT/116, 2023/LV/004, 2023/SI/007, 2024/CH/001, 2024/CH/002, 2024/EE/002, 2024/GR/019, 2024/GR/032, 2024/IT/010, 2024/RO/029, 2024/SI/003, 2024/SK/001, 2025/CH/001, 2025/CH/002, 2025/FR/004, 2025/FR/005, 2025/FR/007, 2025/GB/004, 2025/GB/012, 2025/GB/017, 2025/GR/033, 2025/IT/135, 2025/PL/011, 2026/FI/004, 2026/FR/015, 2026/GB/004, 2026/GB/006, 2026/GB/007, 2026/GR/030, 2026/HR/002, 2026/IT/115, 2026/IT/160, 2026/IT/181, ND/GB/002, ND/GB/003, ND/GB/006) named their parent \"GDPR fines\"; the data is what search engines read, a visitor does not see it.",
+   "what_it_says_now": "The breadcrumb data of those pages now says \"Fines and decisions\", as the title of each page already did. Nothing else on those pages changes.",
    "evidence_url": "https://finoprivacy.com/fines.html",
    "reported_by": "Fino check",
    "credit": null
