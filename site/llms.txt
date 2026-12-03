@@ -4,7 +4,7 @@
 
 Facts about the data:
 
-- Sources: the CMS Enforcement Tracker and GDPRhub (noyb), both CC BY-NC-SA 4.0, and Fino's own readings of official documents (2,844 decisions read), with duplicates merged. Nearly every decision links to the regulator's original.
+- Sources: the CMS Enforcement Tracker and GDPRhub (noyb), both CC BY-NC-SA 4.0, and Fino's own readings of official documents (2,897 decisions read), with duplicates merged. Nearly every decision links to the regulator's original.
 - Each decision has a permanent page at https://finoprivacy.com/decisions/<case number>.html, for example https://finoprivacy.com/decisions/ND-ES-105.html. The case number (e.g. ND/ES/105) is Fino's own: year / country code / number.
 - Fines in other currencies are converted to euro at the European Central Bank rate of the decision date and marked as estimates (≈).
 - Private individuals are never named; they are described (for example "Doctor").
@@ -32,7 +32,7 @@ Facts about the data:
 ## The GDPR
 
 - [The full text, 99 articles and 173 recitals](https://finoprivacy.com/gdpr/)
-- [Article 5: Principles relating to processing of personal data](https://finoprivacy.com/gdpr/article-5.html): 2,285 decisions cite it
+- [Article 5: Principles relating to processing of personal data](https://finoprivacy.com/gdpr/article-5.html): 2,282 decisions cite it
 - [Article 6: Lawfulness of processing](https://finoprivacy.com/gdpr/article-6.html): 1,559 decisions cite it
 - [Article 7: Conditions for consent](https://finoprivacy.com/gdpr/article-7.html): 170 decisions cite it
 - [Article 9: Processing of special categories of personal data](https://finoprivacy.com/gdpr/article-9.html): 353 decisions cite it
@@ -134,7 +134,7 @@ Facts about the data:
 - [Romania](https://finoprivacy.com/countries/romania/): 312 decisions, about €2.4 million in 310 fines with a published amount
 - [Slovakia](https://finoprivacy.com/countries/slovakia/): 13 decisions, €139,800 in 8 fines with a published amount, and 4 more fines with no published amount
 - [Slovenia](https://finoprivacy.com/countries/slovenia/): 106 decisions, €216,388 in 24 fines with a published amount
-- [Spain](https://finoprivacy.com/countries/spain/): 1,337 decisions, €174.0 million in 1,225 fines with a published amount
+- [Spain](https://finoprivacy.com/countries/spain/): 1,337 decisions, €173.9 million in 1,225 fines with a published amount
 - [Sweden](https://finoprivacy.com/countries/sweden/): 87 decisions, about €32.4 million in 48 fines with a published amount
 - [Switzerland](https://finoprivacy.com/countries/switzerland/): 4 decisions, no fine amount
 - [United Kingdom](https://finoprivacy.com/countries/united-kingdom/): 111 decisions, about €123.0 million in 72 fines with a published amount
