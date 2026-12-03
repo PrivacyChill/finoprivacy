@@ -45,7 +45,7 @@ Facts about the data:
 - [Article 24: Responsibility of the controller](https://finoprivacy.com/gdpr/article-24.html): 263 decisions cite it
 - [Article 25: Data protection by design and by default](https://finoprivacy.com/gdpr/article-25.html): 311 decisions cite it
 - [Article 28: Processor](https://finoprivacy.com/gdpr/article-28.html): 207 decisions cite it
-- [Article 32: Security of processing](https://finoprivacy.com/gdpr/article-32.html): 926 decisions cite it
+- [Article 32: Security of processing](https://finoprivacy.com/gdpr/article-32.html): 927 decisions cite it
 - [Article 58: Powers](https://finoprivacy.com/gdpr/article-58.html): 290 decisions cite it
 
 ## The AI Act
