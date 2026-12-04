@@ -452,11 +452,14 @@ function reducedNote(c) {
 const redLabel = c => c.red_flags.includes('p') || c.red_pct === 40 ? 'Reduced for early payment' : 'Reduced under Spanish law';
 const moneyS = c => money(c) + (fineInfo(c).unconfirmed ? (c.status === 'partly_favourable' ? ' (court ruling partly in the regulator’s favour, effect on the fine not stated)' : c.status === 'partly_annulled' ? ' (decision partly annulled by a court, effect on the fine not yet confirmed)' : ' (reduced on appeal, new amount not yet confirmed)') : '');
 const stmtLower = s => /^[A-Z]{3}\b/.test(s) ? s : s.charAt(0).toLowerCase() + s.slice(1);
+/* a fine_note that begins "a penalty payment" says the euro amount is a penalty payment (a French astreinte liquidated, 2024/FR/017), not an Article 83 fine: the title says so, and the dot is not "the total of several fines" */
+const PENALTY_NOTE = /^a penalty payment/;
 function fineInfoPlain(c) {
   /* a fine set in another currency whose euro figure is Fino's estimate, kept after an appeal (case_status): the amount that stands, as the status note gives it, then the estimate */
   const k = fxCur(c), m = !c.est && k && c.status_note ? c.status_note.match(new RegExp(`fine stands at ${k} ([0-9][0-9,.]*[0-9])`)) : null;
   if (m) return { label: `${k} ${m[1]}`, conv: `≈ ${eur(approx(c.fine_eur))}`, note: 'Fino’s estimate in euro', cur: k, none: false };
   if (c.est) return { label: native(c), conv: money(c), note: fxNote(c), none: false, ...(c.fine_note ? { sub: c.fine_note, multi: true } : {}) };   /* several fines, the amount is their total (case_fixes.csv fine_note) */
+  if (c.fine_eur && c.fine_note && PENALTY_NOTE.test(c.fine_note)) return { label: eur(c.fine_eur), sub: c.fine_note, multi: true, penalty: true, none: false, title: `penalty payment${/astreinte/.test(c.fine_note) ? ' (astreinte)' : ''} of ${eur(c.fine_eur)}${/liquidated/.test(c.fine_note) ? ' liquidated' : ''}, not an Art. 83 fine` };
   if (c.fine_eur && c.fine_note) return { label: eur(c.fine_eur), sub: c.fine_note, multi: true, none: false };   /* several fines, fine_eur is their total (added_cases.csv fine_note): the page says so beside the amount, in the title and in the meta */
   if (c.fine_eur) return { label: eur(c.fine_eur), none: false };
   if (c.fine_stmt) return { label: c.fine_stmt, stmt: true, none: false, title: c.best_outcome === 'Fine proposed' ? `GDPR decision: fine proposed, ${stmtLower(c.fine_stmt)}` : `GDPR fine, ${stmtLower(c.fine_stmt)}` };   /* the original gives no single amount (a range, 'mid four-figure amount'): the page says what it says, with its words under it (fine_quote) */
@@ -943,7 +946,7 @@ function sizeBlock(c) {
   return `<p class="size-big">${biggerLine(k.below, k.n, 'in ' + esc(c.country))}${fxCur(c) ? ' (estimated in euro)' : ''}.</p>
     <figure class="dots-fig"><figcaption>${esc(c.country)} &middot; ${num(k.n)} ${k.n === 1 ? 'fine' : 'fines'}</figcaption>${strip(c, FINES_BY_CC[c.country_code], cc, `Every fine in ${c.country}`)}</figure>
     <figure class="dots-fig"><figcaption>All of Europe on Fino &middot; ${num(k.eu_n)} fines &middot; ${k.eu_below >= k.eu_n - 1 ? 'the biggest' : pctBelow(k.eu_below, k.eu_n) === 0 ? 'among the smallest' : `bigger than ${pctBelow(k.eu_below, k.eu_n)}%`}</figcaption>${strip(c, ALL_FINES, 'all', 'Every fine on Fino')}</figure>
-    <p class="size-sub">${[c.fine_note ? 'This dot is the total of several fines.' : '', FINES_BY_CC[c.country_code].length < BELL_MIN || ALL_FINES.length < BELL_MIN ? 'Each dot is one fine.' : '', FINES_BY_CC[c.country_code].length >= BELL_MIN || ALL_FINES.length >= BELL_MIN ? 'Shaded: the fines smaller than this one.' : '', 'Each mark on the scale is ten or a hundred times the one before.'].filter(Boolean).join(' ')}</p>`;
+    <p class="size-sub">${[c.fine_note ? (PENALTY_NOTE.test(c.fine_note) ? 'This dot is a penalty payment, not a fine.' : 'This dot is the total of several fines.') : '', FINES_BY_CC[c.country_code].length < BELL_MIN || ALL_FINES.length < BELL_MIN ? 'Each dot is one fine.' : '', FINES_BY_CC[c.country_code].length >= BELL_MIN || ALL_FINES.length >= BELL_MIN ? 'Shaded: the fines smaller than this one.' : '', 'Each mark on the scale is ten or a hundred times the one before.'].filter(Boolean).join(' ')}</p>`;
 }
 /* "What a DPO could check" (data/dpo-checks.json, from pipeline/dpo_checks.json): prompts for a DPO's own review, drawn
    from what the regulator found, with the regulator's words. A quote in another language shows Fino's English first and
