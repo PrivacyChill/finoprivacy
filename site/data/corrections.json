@@ -4,7 +4,7 @@
   "purpose": "Corrections recorded since 5 November 2026, so a reader can see what changed and why. The list says nothing about errors that have not been found or recorded. The Fino connector's corrections() tool returns this list unchanged.",
   "version": 2,
   "updated": "2026-12-08",
-  "status": "1231 corrections are recorded. The list shows only the errors Fino found or was told about, so a page that is not on it is not proven correct: write to hello@finoprivacy.com and quote the decision number.",
+  "status": "1239 corrections are recorded. The list shows only the errors Fino found or was told about, so a page that is not on it is not proven correct: write to hello@finoprivacy.com and quote the decision number.",
   "fields": {
    "id": "Running number, C-0001 and up",
    "date": "Day the correction went live (YYYY-MM-DD)",
@@ -13556,6 +13556,94 @@
    "what_was_wrong": "The \"Related decisions\" or \"Similar decisions\" section of 154 other pages (2018/AT/004, 2019/ES/002, 2019/ES/003, 2019/ES/012, 2019/ES/013, 2019/ES/016, 2019/ES/017, 2019/ES/026, 2019/GR/001, 2019/GR/003, 2019/RO/023, 2020/BE/004, 2020/BE/005, 2020/ES/017, 2020/ES/019, 2020/ES/024, 2020/ES/026, 2020/ES/028, 2020/ES/043, 2020/ES/050, 2020/ES/053, 2020/ES/069, 2020/ES/073, 2020/ES/102, 2020/ES/103, 2020/ES/104, 2020/ES/105, 2020/ES/110, 2020/ES/111, 2020/ES/113, 2020/ES/122, 2020/ES/124, 2020/ES/125, 2020/ES/126, 2020/ES/132, 2020/ES/133, 2020/ES/180, 2020/IT/015, 2020/NO/002, 2020/NO/011, 2020/NO/024, 2020/NO/026, 2020/RO/006, 2020/RO/023, 2020/RO/026, 2021/CZ/015, 2021/ES/018, 2021/ES/019, 2021/ES/033, 2021/ES/035, 2021/ES/040, 2021/ES/041, 2021/ES/043, 2021/ES/047, 2021/ES/048, 2021/ES/049, 2021/ES/060, 2021/ES/061, 2021/ES/062, 2021/ES/063, 2021/ES/065, 2021/ES/078, 2021/ES/124, 2021/ES/127, 2021/ES/141, 2021/ES/150, 2021/ES/157, 2021/ES/168, 2021/ES/224, 2021/GR/006, 2021/GR/013, 2021/GR/026, 2021/IE/005, 2021/NO/010, 2021/NO/017, 2021/NO/020, 2021/NO/022, 2021/NO/026, 2021/NO/042, 2021/NO/056, 2021/RO/004, 2021/RO/029, 2022/ES/006, 2022/ES/019, 2022/ES/020, 2022/ES/021, 2022/ES/032, 2022/ES/036, 2022/ES/044, 2022/ES/101, 2022/ES/128, 2022/ES/148, 2022/ES/168, 2022/ES/195, 2022/ES/209, 2022/GR/035, 2022/HU/002, 2022/IT/051, 2022/NO/004, 2022/NO/005, 2022/PT/002, 2023/ES/008, 2023/ES/035, 2023/ES/065, 2023/ES/082, 2023/ES/109, 2023/ES/110, 2023/ES/135, 2023/ES/143, 2023/ES/165, 2023/ES/188, 2023/ES/190, 2023/ES/218, 2023/ES/249, 2023/GR/008, 2023/GR/010, 2023/NO/003, 2023/RO/020, 2024/ES/030, 2024/ES/031, 2024/ES/052, 2024/ES/083, 2024/ES/095, 2024/ES/096, 2024/ES/098, 2024/ES/103, 2024/ES/108, 2024/ES/147, 2024/GR/001, 2024/RO/004, 2024/RO/008, 2025/BE/023, 2025/DE/006, 2025/ES/043, 2025/ES/107, 2025/ES/108, 2025/ES/171, 2025/GR/011, 2025/GR/020, 2025/RO/053, 2025/RO/073, 2026/ES/025, 2026/ES/045, 2026/ES/049, 2026/ES/050, 2026/ES/051, 2026/ES/052, 2026/GR/002, 2026/GR/003, 2026/GR/008, 2026/NO/006, ND/ES/087, ND/ES/100, ND/ES/102) was updated.",
    "what_it_says_now": "The sections now follow the corrected data.",
    "evidence_url": "https://finoprivacy.com/fines.html",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1232",
+   "date": "2026-12-08",
+   "fino_id": "2023/ES/267",
+   "page_url": "https://finoprivacy.com/decisions/2023-ES-267.html",
+   "what_was_wrong": "The page showed a fine of EUR 70,000 and listed Art. 6(1) and Art. 83(5)(a) as the rules involved (GDPRhub's figures). The AEPD resolution records that EUR 70,000 was the amount proposed; the company paid EUR 56,000 on 1 July 2023 with the 20% reduction for voluntary payment (Art. 85(2) LPACAP), and the AEPD closed the proceedings. Art. 83(5)(a) is the penalty provision, not a rule found breached.",
+   "what_it_says_now": "The page now shows EUR 56,000, the amount paid, with the EUR 70,000 proposed and the 20% reduction noted, and lists Art. 6(1), only. It is read from the AEPD resolution and the link goes to it.",
+   "evidence_url": "https://www.aepd.es/es/documento/ps-00139-2023.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1233",
+   "date": "2026-12-08",
+   "fino_id": "2023/ES/054",
+   "page_url": "https://finoprivacy.com/decisions/2023-ES-054.html",
+   "what_was_wrong": "The page showed one fine of EUR 70,000 (the CMS Enforcement Tracker's figure). The operative part of the AEPD resolution imposes two fines: EUR 50,000 for Art. 5(1)(f) and EUR 20,000 for Art. 32, EUR 70,000 in all.",
+   "what_it_says_now": "The page now shows EUR 70,000 as 'in total, two fines' and lists Art. 5(1)(f) and Art. 32.",
+   "evidence_url": "https://www.aepd.es/documento/ps-00272-2023.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1234",
+   "date": "2026-12-08",
+   "fino_id": "2023/ES/077",
+   "page_url": "https://finoprivacy.com/decisions/2023-ES-077.html",
+   "what_was_wrong": "The page listed Art. 6(1) and Art. 83(5) as the rules involved (from the CMS Enforcement Tracker). The AEPD resolution finds a breach of Art. 6(1) only; Art. 83(5) is the penalty provision.",
+   "what_it_says_now": "The list now reads: Art. 6(1).",
+   "evidence_url": "https://www.aepd.es/documento/ps-00218-2023.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1235",
+   "date": "2026-12-08",
+   "fino_id": "2023/ES/146",
+   "page_url": "https://finoprivacy.com/decisions/2023-ES-146.html",
+   "what_was_wrong": "The page said 'Decided 14 June 2023' (the CMS Enforcement Tracker's date) and named the company 'Digi Spain Telecom, S.L.U.'. The published resolution states no date of signature. Its recitals date a request by the company for more time to 27 December 2023 and the receipt of its answer to 19 January 2023, which cannot both be right, so Fino cannot confirm any date. Its operative part names the company 'DIGI SPAIN TELECOM, S.L.'.",
+   "what_it_says_now": "The page now shows no decision date and names the company 'Digi Spain Telecom, S.L.'.",
+   "evidence_url": "https://www.aepd.es/es/documento/ps-00501-2022.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1236",
+   "date": "2026-12-08",
+   "fino_id": "2023/ES/152",
+   "page_url": "https://finoprivacy.com/decisions/2023-ES-152.html",
+   "what_was_wrong": "The page said 'Decided 9 June 2023' (the CMS Enforcement Tracker's date). The published resolution states no date of signature. Its recitals date a request by the company for more time to 27 December 2023 and the receipt of its answer to 18 January 2023, which cannot both be right, so Fino cannot confirm any date.",
+   "what_it_says_now": "The page now shows no decision date.",
+   "evidence_url": "https://www.aepd.es/es/documento/ps-00504-2022.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1237",
+   "date": "2026-12-08",
+   "fino_id": "2023/ES/147",
+   "page_url": "https://finoprivacy.com/decisions/2023-ES-147.html",
+   "what_was_wrong": "The page named the company 'Digi Spain Telecom, S.L.U.' (the CMS Enforcement Tracker's name). The operative part of the AEPD resolution names it 'DIGI SPAIN TELECOM, S.L.'.",
+   "what_it_says_now": "The page now names the company 'Digi Spain Telecom, S.L.'.",
+   "evidence_url": "https://www.aepd.es/es/documento/ps-00502-2022.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1238",
+   "date": "2026-12-08",
+   "fino_id": "2023/ES/158",
+   "page_url": "https://finoprivacy.com/decisions/2023-ES-158.html",
+   "what_was_wrong": "The page named the company 'Digi Spain Telecom, S.L.U.' (the CMS Enforcement Tracker's name). The operative part of the AEPD resolution names it 'DIGI SPAIN TELECOM, S.L.'.",
+   "what_it_says_now": "The page now names the company 'Digi Spain Telecom, S.L.'.",
+   "evidence_url": "https://www.aepd.es/es/documento/ps-00503-2022.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1239",
+   "date": "2026-12-08",
+   "fino_id": null,
+   "page_url": "https://finoprivacy.com/fines.html",
+   "what_was_wrong": "The \"Related decisions\" or \"Similar decisions\" section of 10 other pages (2020/ES/045, 2020/ES/170, 2022/ES/007, 2022/ES/040, 2022/ES/046, 2023/ES/037, 2023/ES/289, 2024/ES/049, 2024/ES/142, 2025/ES/154) was updated, for three reasons. (1) 2020/ES/045, 2020/ES/170, 2024/ES/142 and 2025/ES/154 no longer list 2023/ES/267 or 2023/ES/077 as similar decisions, because after C-1232 and C-1234 they no longer share Art. 83 with those pages; other decisions are listed instead. (2) 2022/ES/007, 2023/ES/037 and 2023/ES/289 list 2023/ES/077 or 2023/ES/267 with the corrected data (Art. 6 only for 077; EUR 56,000 and Art. 6 for 267); on 2023/ES/289 the total for Holaluz-Clidom, S.A. also goes from EUR 745,000 to EUR 731,000. (3) 2022/ES/040, 2022/ES/046 and 2024/ES/049 list 2023/ES/054 with its articles in the order of the decision (Art. 5(1)(f), then Art. 32; see C-1233).",
+   "what_it_says_now": "The sections now follow the corrected data.",
+   "evidence_url": "https://www.aepd.es/es/documento/ps-00139-2023.pdf",
    "reported_by": "Fino check",
    "credit": null
   }
