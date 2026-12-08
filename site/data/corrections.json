@@ -3,8 +3,8 @@
   "name": "Fino corrections",
   "purpose": "Corrections recorded since 5 November 2026, so a reader can see what changed and why. The list says nothing about errors that have not been found or recorded. The Fino connector's corrections() tool returns this list unchanged.",
   "version": 2,
-  "updated": "2026-12-06",
-  "status": "1227 corrections are recorded. The list shows only the errors Fino found or was told about, so a page that is not on it is not proven correct: write to hello@finoprivacy.com and quote the decision number.",
+  "updated": "2026-12-08",
+  "status": "1231 corrections are recorded. The list shows only the errors Fino found or was told about, so a page that is not on it is not proven correct: write to hello@finoprivacy.com and quote the decision number.",
   "fields": {
    "id": "Running number, C-0001 and up",
    "date": "Day the correction went live (YYYY-MM-DD)",
@@ -13511,6 +13511,50 @@
    "page_url": "https://finoprivacy.com/fines.html",
    "what_was_wrong": "The \"Related decisions\" section (similar decisions, same company, same group) of 95 other pages (2018/PT/002, 2019/FR/004, 2019/PL/006, 2019/PT/001, 2019/PT/005, 2019/PT/008, 2020/ES/002, 2020/ES/004, 2020/ES/065, 2020/ES/121, 2020/GR/007, 2020/GR/013, 2020/GR/020, 2020/PL/012, 2021/ES/004, 2021/ES/074, 2021/FR/024, 2021/GR/015, 2021/GR/024, 2021/NO/018, 2021/NO/024, 2021/NO/027, 2021/PT/002, 2022/ES/037, 2022/ES/046, 2022/ES/111, 2022/FI/013, 2022/FI/027, 2022/FR/005, 2022/GR/009, 2022/GR/024, 2022/GR/034, 2022/GR/039, 2022/GR/040, 2022/NO/007, 2022/PL/015, 2022/PL/021, 2022/PL/022, 2023/ES/009, 2023/ES/019, 2023/ES/198, 2023/ES/277, 2023/FI/018, 2023/FR/020, 2023/GR/020, 2023/GR/024, 2023/GR/031, 2023/IT/059, 2023/NO/002, 2023/PL/007, 2024/ES/041, 2024/ES/067, 2024/ES/094, 2024/ES/148, 2024/FI/002, 2024/FI/010, 2024/FR/002, 2024/GR/005, 2024/GR/012, 2024/GR/013, 2024/GR/017, 2024/GR/018, 2024/GR/021, 2024/GR/024, 2024/GR/025, 2024/GR/034, 2024/PL/001, 2024/PL/011, 2024/PL/012, 2024/PL/013, 2024/PT/001, 2025/ES/001, 2025/ES/106, 2025/ES/114, 2025/ES/174, 2025/FI/001, 2025/FI/003, 2025/GR/003, 2025/GR/004, 2025/IT/087, 2025/PL/005, 2025/PL/014, 2025/PL/020, 2026/ES/054, 2026/GR/002, 2026/GR/004, 2026/GR/005, 2026/GR/018, 2026/GR/019, 2026/GR/023, 2026/GR/024, 2026/GR/029, 2026/IT/106, 2026/PL/007, ND/ES/087) showed decisions as they stood before this release: the data of a decision it lists or adds up (its fine, its date or the order of its Rules involved; for example the total for Banco Bilbao Vizcaya Argentaria, S.A. goes from EUR 12.2 million to EUR 12.6 million because 2023/ES/059 now shows EUR 1,184,000 and not EUR 800,000, and a bank group’s total changes because 2024/PL/018 now shows no company name and its fine in zloty) changed in this release.",
    "what_it_says_now": "The section now follows the corrected data (the lists, the totals for the same company and group, and the order of the articles). Nothing else on those pages changes except the size picture (where a fine ranks among all fines), which moves because the data changed.",
+   "evidence_url": "https://finoprivacy.com/fines.html",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1228",
+   "date": "2026-12-08",
+   "fino_id": "2019/GR/005",
+   "page_url": "https://finoprivacy.com/decisions/2019-GR-005.html",
+   "what_was_wrong": "The page said 'Decided 30 July 2019' (the CMS Enforcement Tracker's date) and listed Art. 13(1)(c), 14(1)(c), 5(1), 5(2) and 6(1) as the rules involved. The Authority's full public decision 26/2019 is dated 'Athens, 26-07-2019' (protocol no. G/EX/5230), finds breaches of Art. 5(1)(a) and 5(2), applies them together with Art. 6(1), and imposes one fine of EUR 150,000; the other principles of Art. 5 were not examined.",
+   "what_it_says_now": "The page now says 'Decided 26 July 2019' and lists Art. 5(1)(a), 6(1) and 5(2), only. The explanation attributes Art. 13(1)(c) and 14(1)(c) to the Authority's English summary, without indexing them as grounds for the fine. It is read from the decision itself and the link goes to the Authority's full decision.",
+   "evidence_url": "https://www.dpa.gr/sites/default/files/2020-05/26_2019anonym.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1229",
+   "date": "2026-12-08",
+   "fino_id": "2023/GR/006",
+   "page_url": "https://finoprivacy.com/decisions/2023-GR-006.html",
+   "what_was_wrong": "The page listed Art. 12(3), 12(4) and 12(5) with Art. 15(1), 21(3) and 25(1). The operative part of Decision 20/2023 imposes three fines: EUR 60,000 for Art. 21(3), EUR 60,000 for Art. 15(1) with Art. 12(2), (3) and (4), and EUR 30,000 for Art. 25(1). It does not mention Art. 12(5); it states no total.",
+   "what_it_says_now": "The page now lists Art. 21(3), 15(1), 12(2), 12(3), 12(4) and 25(1), shows the EUR 150,000 as 'in total, three fines' (the sum of the three), and links the decision itself. The reading covers part of the decision (marked as such).",
+   "evidence_url": "https://www.dpa.gr/sites/default/files/2023-06/20_2023%20anonym.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1230",
+   "date": "2026-12-08",
+   "fino_id": "2018/PT/002",
+   "page_url": "https://finoprivacy.com/decisions/2018-PT-002.html",
+   "what_was_wrong": "The page named the hospital centre (the name the CMS Enforcement Tracker gives). The CNPD deliberation 984/2018 blacks out the respondent's name in the published copy and calls it only \"a arguida\" (the respondent).",
+   "what_it_says_now": "The page now describes it as \"Public hospital centre (name not in the published decision)\". The fine (EUR 400,000) and the date (9 October 2018) are as the deliberation states them.",
+   "evidence_url": "https://www.cnpd.pt/umbraco/surface/cnpdDecision/download/121680",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1231",
+   "date": "2026-12-08",
+   "fino_id": null,
+   "page_url": "https://finoprivacy.com/fines.html",
+   "what_was_wrong": "The \"Related decisions\" or \"Similar decisions\" section of 154 other pages (2018/AT/004, 2019/ES/002, 2019/ES/003, 2019/ES/012, 2019/ES/013, 2019/ES/016, 2019/ES/017, 2019/ES/026, 2019/GR/001, 2019/GR/003, 2019/RO/023, 2020/BE/004, 2020/BE/005, 2020/ES/017, 2020/ES/019, 2020/ES/024, 2020/ES/026, 2020/ES/028, 2020/ES/043, 2020/ES/050, 2020/ES/053, 2020/ES/069, 2020/ES/073, 2020/ES/102, 2020/ES/103, 2020/ES/104, 2020/ES/105, 2020/ES/110, 2020/ES/111, 2020/ES/113, 2020/ES/122, 2020/ES/124, 2020/ES/125, 2020/ES/126, 2020/ES/132, 2020/ES/133, 2020/ES/180, 2020/IT/015, 2020/NO/002, 2020/NO/011, 2020/NO/024, 2020/NO/026, 2020/RO/006, 2020/RO/023, 2020/RO/026, 2021/CZ/015, 2021/ES/018, 2021/ES/019, 2021/ES/033, 2021/ES/035, 2021/ES/040, 2021/ES/041, 2021/ES/043, 2021/ES/047, 2021/ES/048, 2021/ES/049, 2021/ES/060, 2021/ES/061, 2021/ES/062, 2021/ES/063, 2021/ES/065, 2021/ES/078, 2021/ES/124, 2021/ES/127, 2021/ES/141, 2021/ES/150, 2021/ES/157, 2021/ES/168, 2021/ES/224, 2021/GR/006, 2021/GR/013, 2021/GR/026, 2021/IE/005, 2021/NO/010, 2021/NO/017, 2021/NO/020, 2021/NO/022, 2021/NO/026, 2021/NO/042, 2021/NO/056, 2021/RO/004, 2021/RO/029, 2022/ES/006, 2022/ES/019, 2022/ES/020, 2022/ES/021, 2022/ES/032, 2022/ES/036, 2022/ES/044, 2022/ES/101, 2022/ES/128, 2022/ES/148, 2022/ES/168, 2022/ES/195, 2022/ES/209, 2022/GR/035, 2022/HU/002, 2022/IT/051, 2022/NO/004, 2022/NO/005, 2022/PT/002, 2023/ES/008, 2023/ES/035, 2023/ES/065, 2023/ES/082, 2023/ES/109, 2023/ES/110, 2023/ES/135, 2023/ES/143, 2023/ES/165, 2023/ES/188, 2023/ES/190, 2023/ES/218, 2023/ES/249, 2023/GR/008, 2023/GR/010, 2023/NO/003, 2023/RO/020, 2024/ES/030, 2024/ES/031, 2024/ES/052, 2024/ES/083, 2024/ES/095, 2024/ES/096, 2024/ES/098, 2024/ES/103, 2024/ES/108, 2024/ES/147, 2024/GR/001, 2024/RO/004, 2024/RO/008, 2025/BE/023, 2025/DE/006, 2025/ES/043, 2025/ES/107, 2025/ES/108, 2025/ES/171, 2025/GR/011, 2025/GR/020, 2025/RO/053, 2025/RO/073, 2026/ES/025, 2026/ES/045, 2026/ES/049, 2026/ES/050, 2026/ES/051, 2026/ES/052, 2026/GR/002, 2026/GR/003, 2026/GR/008, 2026/NO/006, ND/ES/087, ND/ES/100, ND/ES/102) was updated.",
+   "what_it_says_now": "The sections now follow the corrected data.",
    "evidence_url": "https://finoprivacy.com/fines.html",
    "reported_by": "Fino check",
    "credit": null
