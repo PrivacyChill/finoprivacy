@@ -4,7 +4,7 @@
   "purpose": "Corrections recorded since 5 November 2026, so a reader can see what changed and why. The list says nothing about errors that have not been found or recorded. The Fino connector's corrections() tool returns this list unchanged.",
   "version": 2,
   "updated": "2026-12-08",
-  "status": "1239 corrections are recorded. The list shows only the errors Fino found or was told about, so a page that is not on it is not proven correct: write to hello@finoprivacy.com and quote the decision number.",
+  "status": "1247 corrections are recorded. The list shows only the errors Fino found or was told about, so a page that is not on it is not proven correct: write to hello@finoprivacy.com and quote the decision number.",
   "fields": {
    "id": "Running number, C-0001 and up",
    "date": "Day the correction went live (YYYY-MM-DD)",
@@ -13644,6 +13644,94 @@
    "what_was_wrong": "The \"Related decisions\" or \"Similar decisions\" section of 10 other pages (2020/ES/045, 2020/ES/170, 2022/ES/007, 2022/ES/040, 2022/ES/046, 2023/ES/037, 2023/ES/289, 2024/ES/049, 2024/ES/142, 2025/ES/154) was updated, for three reasons. (1) 2020/ES/045, 2020/ES/170, 2024/ES/142 and 2025/ES/154 no longer list 2023/ES/267 or 2023/ES/077 as similar decisions, because after C-1232 and C-1234 they no longer share Art. 83 with those pages; other decisions are listed instead. (2) 2022/ES/007, 2023/ES/037 and 2023/ES/289 list 2023/ES/077 or 2023/ES/267 with the corrected data (Art. 6 only for 077; EUR 56,000 and Art. 6 for 267); on 2023/ES/289 the total for Holaluz-Clidom, S.A. also goes from EUR 745,000 to EUR 731,000. (3) 2022/ES/040, 2022/ES/046 and 2024/ES/049 list 2023/ES/054 with its articles in the order of the decision (Art. 5(1)(f), then Art. 32; see C-1233).",
    "what_it_says_now": "The sections now follow the corrected data.",
    "evidence_url": "https://www.aepd.es/es/documento/ps-00139-2023.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1240",
+   "date": "2026-12-08",
+   "fino_id": "2025/EE/006",
+   "page_url": "https://finoprivacy.com/decisions/2025-EE-006.html",
+   "what_was_wrong": "The page listed Art. 15(1) and Art. 17(1) as the rules involved, and its summary called the conditional payment a fine. The AKI decision of 5 September 2025 is a binding order (ettekirjutus) made after the company did not answer a data subject's access request: to answer it and give a copy of the data, then to erase the data unless an exception in Art. 17(3) applies, to explain any refusal and to copy its reply to the AKI. The order to give a copy applies unless there are grounds to restrict access to the data (“kui puuduvad isikuandmetega tutvumise õiguse piiramise alused”). The EUR 2,000 it mentions is a payment the AKI warns of if the order is not obeyed; it is not a fine.",
+   "what_it_says_now": "The page now lists Art. 12(3), 15(1) and 15(3) (the access request that went unanswered), keeps the outcome 'Violation found', shows no fine, and its summary separates the access request from the erasure the complaint also asked for; the erasure direction (Art. 17) is described in the summary, not listed as a breach. The summary on the page was a GDPRhub (noyb) summary; it is now Fino's own summary, read in the regulator's decision, so the GDPRhub credit and the links to the GDPRhub listing are gone from the page; the link to the regulator’s decision stays. The page now also shows the sector (Industry and Commerce), the sector of the party in the original decision.",
+   "evidence_url": "https://www.aki.ee/sites/default/files/documents/2025-11/Ettekirjutus-hoiatus%20isikuandmete%20kaitse%20asjas%2005.09.2025%20DirectMarketing%20O%C3%9C.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1241",
+   "date": "2026-12-08",
+   "fino_id": "2023/EE/002",
+   "page_url": "https://finoprivacy.com/decisions/2023-EE-002.html",
+   "what_was_wrong": "The page showed no outcome. The AKI decision of 10 March 2023 finds that no legal basis in Art. 6(1) exists for publishing the personal data and is a binding order (ettekirjutus) to stop publishing other people's personal data in a Facebook group without valid consent. The EUR 1,500 it mentions is a payment the AKI warns of if the order is not obeyed; it is not a fine.",
+   "what_it_says_now": "The page now shows the outcome 'Violation found' and no fine, and names the party as a private person (the decision is addressed to a masked person, the administrator of the group). The summary on the page was a GDPRhub (noyb) summary; it is now Fino's own summary, read in the regulator's decision, so the GDPRhub credit and the links to the GDPRhub listing are gone from the page; the link to the regulator’s decision stays. The page now also shows the sector (Individuals and Private Associations), the sector of the party in the original decision.",
+   "evidence_url": "https://www.aki.ee/sites/default/files/ettekirjutus-hoiatus_isikuandmete_kaitse_asjas_2.1-1-23-2891_eraisik.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1242",
+   "date": "2026-12-08",
+   "fino_id": "2020/EE/008",
+   "page_url": "https://finoprivacy.com/decisions/2020-EE-008.html",
+   "what_was_wrong": "The page listed Art. 6 as the rule involved and gave the AKI's reference 2.1-1/19/4627, the number of the earlier refusal that was challenged. The AKI's review decision of 4 March 2020 upheld the challenge to that refusal and took the complaint into proceedings under the Estonian Administrative Procedure Act. It explains that reusing and publishing business-register data needs a legal basis (Art. 6) and mentions Art. 77(1), but makes no finding on whether the processing was lawful; the merits stay open.",
+   "what_it_says_now": "The page now lists no GDPR article as breached, names HMS § 85(2) as the basis of the review in the Rules involved section and keeps it apart from the GDPR provisions the reasons discuss (Art. 6, Art. 77(1)), gives the review decision's own reference, 2.1-3/20/287, says that the AKI accepted the complaint for examination and left the merits open, and shows the party as an organisation (two companies named in the complaint) instead of 'Not named in the source'. No single company is shown as the controller. The summary on the page was a GDPRhub (noyb) summary; it is now Fino's own summary, read in the regulator's decision, so the GDPRhub credit and the links to the GDPRhub listing are gone from the page; the link to the regulator’s decision stays. The page now also shows the sector (Industry and Commerce), the sector of the party in the original decision.",
+   "evidence_url": "https://www.aki.ee/sites/default/files/vaideotsused/2020/vaideotsus_04.03.2020_isikuandmete_kaitse_asjas_nr_2.1.-3-20-287_-_andmekaitse_inspektsioon_-_eraisik.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1243",
+   "date": "2026-12-08",
+   "fino_id": "2020/EE/007",
+   "page_url": "https://finoprivacy.com/decisions/2020-EE-007.html",
+   "what_was_wrong": "The page listed Art. 15(1) and Art. 15(3) and the outcome 'Violation found'. In its review decision of 10 January 2020 (2.1.-3/19/4304) the AKI set aside its earlier decision to return the administrative challenge and put the challenge back into proceedings, to be heard by another official. It makes no finding that the association breached the GDPR.",
+   "what_it_says_now": "The page now shows the outcome 'Other Outcome' and lists no GDPR article as breached; the Rules involved section names HMS § 85(2) as the basis of the review and keeps it apart from Art. 15(1) and (3) GDPR, which the reasons discuss. The summary on the page was a GDPRhub (noyb) summary; it is now Fino's own summary, read in the regulator's decision, so the GDPRhub credit and the links to the GDPRhub listing are gone from the page; the link to the regulator’s decision stays. The page now also shows the sector (Individuals and Private Associations), the sector of the party in the original decision.",
+   "evidence_url": "https://www.aki.ee/sites/default/files/vaideotsused/2020/vaideotsus_10.01.2020_avaliku_teabe_asjas_nr_2.1.-3-19-4303_-_eraisik_-_aiwil_oigusburoo_ou.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1244",
+   "date": "2026-12-08",
+   "fino_id": "2019/EE/001",
+   "page_url": "https://finoprivacy.com/decisions/2019-EE-001.html",
+   "what_was_wrong": "The page listed Art. 12(1), 13(4), 14(5)(a) and 15 as the rules involved and linked two GDPRhub listings of the case. In its review decision of 13 November 2019 (2.1.-3/19/3971) the AKI upheld the challenge in full and reopened its supervision proceedings, because it had relied on a rule that came into force after the requests. It makes no finding of a breach.",
+   "what_it_says_now": "The page now lists no GDPR article as breached, says which law the review applies (the operative part rests on HMS § 85(2); the reasons cite § 56(4) to explain why the remaining grounds are not addressed; whether the bank breached the GDPR is left for the reopened investigation), and links the regulator's decision itself instead of the GDPRhub listings. The summary on the page was a GDPRhub (noyb) summary; it is now Fino's own summary, read in the regulator's decision, so the GDPRhub credit and the links to the GDPRhub listing are gone from the page; the link to the regulator’s decision stays. The page now also shows the sector (Finance, Insurance and Consulting), the sector of the party in the original decision.",
+   "evidence_url": "https://www.aki.ee/sites/default/files/vaideotsused/2019/vaideotsus_13.11.2019_isiku_andmete_kaitse_asjas_nr_2.1.-3-19-3971_eraisik__0.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1245",
+   "date": "2026-12-08",
+   "fino_id": "2025/LT/010",
+   "page_url": "https://finoprivacy.com/decisions/2025-LT-010.html",
+   "what_was_wrong": "The page listed Art. 4(1) and Art. 6(1)(c) as the rules involved. The VDAI decision of 13 August 2025 (3R-1078) rejected the complaint as unfounded: it found that the controller's use of the full identifier to check identity was lawful under Art. 6(1)(c).",
+   "what_it_says_now": "The page now lists no GDPR article as breached and says that the decision applies Art. 6(1)(c) and discusses Art. 4(1). The reference is now shown as 3R-1078 (2.13-1 E), as printed in the decision. The summary on the page was a GDPRhub (noyb) summary; it is now Fino's own summary, read in the regulator's decision, so the GDPRhub credit and the links to the GDPRhub listing are gone from the page; the link to the regulator’s decision stays.",
+   "evidence_url": "https://vdai.lrv.lt/public/canonical/1755581167/1057/2025-08-13%20sprendimas%20Nr.%203R-1078%20(2.13-1.E).pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1246",
+   "date": "2026-12-08",
+   "fino_id": "2025/LT/003",
+   "page_url": "https://finoprivacy.com/decisions/2025-LT-003.html",
+   "what_was_wrong": "The page's summary said the DPA 'warned' a politician and described the case as a clarification about direct marketing and political advertising. The VDAI decision of 15 May 2025 (3R-537) upheld the complaint, found several infringements, reprimanded the person (not a warning) and ordered them to complete the access response by 16 June 2025.",
+   "what_it_says_now": "The page now gives a summary of the decision: the infringements found, the reprimand and the access order; the outcome stays 'Violation found'. The reference is now shown as 3R-537 (2.13-1.E), as printed in the decision. The summary on the page was a GDPRhub (noyb) summary; it is now Fino's own summary, read in the regulator's decision, so the GDPRhub credit and the links to the GDPRhub listing are gone from the page; the link to the regulator’s decision stays. The page now also shows the sector (Individuals and Private Associations), the sector of the party in the original decision.",
+   "evidence_url": "https://vdai.lrv.lt/public/canonical/1747655502/880/2025-05-15%20sprendimas%20Nr.%203R-537%20(2.13-1.E).pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1247",
+   "date": "2026-12-08",
+   "fino_id": null,
+   "page_url": "https://finoprivacy.com/fines.html",
+   "what_was_wrong": "The \"Related decisions\" or \"Similar decisions\" section of 11 other pages (2020/EE/011, 2021/EE/001, 2022/EE/001, 2023/LT/001, 2025/EE/005, 2025/EE/007, 2025/EE/009, 2025/LT/007, 2025/LT/009, 2026/EE/001, 2026/LT/008) was updated. Each card in these lists shows a related decision’s party label, year, whether it has a fine, and an abbreviated list of its articles; it shows no outcome. The cards are rebuilt from the data: where a list shows one of the seven decisions corrected in this release, the card now shows that decision’s corrected articles, and a list that picks its entries by shared articles may now pick other decisions. The Estonia and Lithuania country pages and the filters on the fines list also now show the corrected rows of these seven decisions (articles, sector, party label).",
+   "what_it_says_now": "The sections now follow the data of this release.",
+   "evidence_url": "https://www.aki.ee/sites/default/files/documents/2025-11/Ettekirjutus-hoiatus%20isikuandmete%20kaitse%20asjas%2005.09.2025%20DirectMarketing%20O%C3%9C.pdf",
    "reported_by": "Fino check",
    "credit": null
   }
