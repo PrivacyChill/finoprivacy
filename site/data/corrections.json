@@ -4,7 +4,7 @@
   "purpose": "Corrections recorded since 5 November 2026, so a reader can see what changed and why. The list says nothing about errors that have not been found or recorded. The Fino connector's corrections() tool returns this list unchanged.",
   "version": 2,
   "updated": "2026-12-09",
-  "status": "1253 corrections are recorded. The list shows only the errors Fino found or was told about, so a page that is not on it is not proven correct: write to hello@finoprivacy.com and quote the decision number.",
+  "status": "1260 corrections are recorded. The list shows only the errors Fino found or was told about, so a page that is not on it is not proven correct: write to hello@finoprivacy.com and quote the decision number.",
   "fields": {
    "id": "Running number, C-0001 and up",
    "date": "Day the correction went live (YYYY-MM-DD)",
@@ -13798,6 +13798,83 @@
    "what_was_wrong": "The \"Related decisions\" or \"Similar decisions\" section of 2 other pages (2022/MT/006, 2022/MT/007) was updated. Each card in these lists shows a related decision’s party label, year, whether it has a fine, and an abbreviated list of its articles; it shows no outcome. The cards are rebuilt from the data: where a list shows one of the five decisions corrected in this release, the card now shows that decision’s corrected articles and, for the Maltese decision, the party label “Organisation (private limited company in Malta)” instead of “Not named in the source” (the cards still show Arts 12, 15), and a list that picks its entries by shared articles may now pick other decisions. The titles of two pages not corrected here (2022/MT/006 and 2019/PT/008) are shorter than before: they no longer need a month or a regulator and date to be told apart from the pages of this release. The country pages for Malta, Portugal, Luxembourg and the Netherlands and the filters on the fines list also now show the corrected rows of these five decisions (articles, outcome, sector, party label).",
    "what_it_says_now": "The sections now follow the data of this release.",
    "evidence_url": "https://edpb.europa.eu/system/files/2023-05/mt_2022-12decisionpublic_redacted_0.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1254",
+   "date": "2026-12-09",
+   "fino_id": "2019/LT/001",
+   "page_url": "https://finoprivacy.com/decisions/2019-LT-001.html",
+   "what_was_wrong": "The page was a tracker page: it said “Nobody has summarised this decision yet”, showed the party as “Payment service provider UAB MisterTango”, the generic violation-type label “Insufficient fulfilment of data breach notification obligations”, the day 16 May 2019 (from the tracker) and a link to the CMS Enforcement Tracker entry and, for the regulator's document, the button “The regulator’s decision”.",
+   "what_it_says_now": "The page now gives Fino's own summary read in the regulator's official summary (the Lithuanian inspectorate VDAI): the payment initiation provider collected more data than it needed and kept it longer than necessary, a page with bank customers' payment details was open to the public for at least two days, its security measures were inadequate and it did not notify the authority of the breach. The fine of EUR 61,500 is unchanged; the articles are shown as Arts 5, 32 and 33. The party is shown as UAB MisterTango and the generic label is no longer shown. The date is shown as 2019, as in the regulator's summary, which prints only the year; a note on the page says that public lists of this decision give different days in May 2019 (16 and 17 May). The words under the date read “Year only in the regulator’s summary”. The CMS Enforcement Tracker link is gone, and the button to the regulator's document now reads “The regulator’s summary”. The “Source” label in the page header reads “Read in the regulator’s summary” instead of “Not read yet”.",
+   "evidence_url": "https://vdai.lrv.lt/uploads/vdai/documents/files/Mokejimo%20inciavimo%20paslaugos%20(privatusis)%202019(1).pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1255",
+   "date": "2026-12-09",
+   "fino_id": "2020/LT/002",
+   "page_url": "https://finoprivacy.com/decisions/2020-LT-002.html",
+   "what_was_wrong": "The page showed a GDPRhub summary (a fine for a failure to implement sufficient technical and organisational measures in the education procedures of an adopted child), the day 21 October 2020 (from the tracker), a generic violation-type label, the credit line “Summary from the GDPRhub page for this decision, written by its volunteers, not by Fino”, links to the GDPRhub and CMS Enforcement Tracker entries and, for the regulator's document, the button “The regulator’s decision”.",
+   "what_it_says_now": "The page now gives Fino's own summary read in the regulator's official summary: after a monthly update from the Population Register, the municipality's education application system replaced an applicant's e-mail address with the address of one of the child's biological parents, and information about the adoption was disclosed; the VDAI found a breach of the accuracy and the integrity and confidentiality principles of Art. 5(1)(d) and (f) and fined the municipal administration EUR 15,000 (unchanged). The date is shown as 2020, as in the regulator's summary, which prints only the year; the fine print now begins “Date from the regulator’s summary; CMS gives 21 October 2020” (it had no such line) and a note says that public lists give different days (28 September and 21 October 2020); the words under the date read “Year only in the regulator’s summary”. The generic label, the GDPRhub credit line and the GDPRhub and CMS links are gone, and the button to the regulator's document now reads “The regulator’s summary”. The “Source” label in the page header reads “Read in the regulator’s summary” instead of “Summary only”.",
+   "evidence_url": "https://vdai.lrv.lt/uploads/vdai/documents/files/Savivaldybes%20administracija%20(viesasis)%202020.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1256",
+   "date": "2026-12-09",
+   "fino_id": "2021/LT/002",
+   "page_url": "https://finoprivacy.com/decisions/2021-LT-002.html",
+   "what_was_wrong": "The page showed a GDPRhub summary (“The Lithuanian DPA fined a sports club approximately €20,000 for processing the biometric data of its customers and employees ...”), the day 21 June 2021 (from the tracker), a generic violation-type label, the GDPRhub credit line, links to the GDPRhub and CMS Enforcement Tracker entries and, for the regulator's document, the button “The regulator’s decision”.",
+   "what_it_says_now": "The page now gives Fino's own summary read in the regulator's official summary: an individual reported that a gym required a fingerprint scan with no alternative, and the VDAI found the customers' consent invalid and the processing of employees' fingerprints unlawful, the privacy information incomplete, and no data protection impact assessment and no records of processing, and fined UAB VS FITNESS EUR 20,000 (unchanged). The date is shown as 2021, as in the regulator's summary, which prints only the year; the words under the date read “Year only in the regulator’s summary”; the fine print now begins “Date from the regulator’s summary; CMS gives 21 June 2021” (it had no such line). The generic label, the GDPRhub credit line and the GDPRhub and CMS links are gone, and the button to the regulator's document now reads “The regulator’s summary”. The “Source” label in the page header reads “Read in the regulator’s summary” instead of “Summary only”.",
+   "evidence_url": "https://vdai.lrv.lt/uploads/vdai/documents/files/2021%20Sporto%20klubas%20LT%20(privatus).pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1257",
+   "date": "2026-12-09",
+   "fino_id": "2021/LT/003",
+   "page_url": "https://finoprivacy.com/decisions/2021-LT-003.html",
+   "what_was_wrong": "The page was a tracker page: it said “Nobody has summarised this decision yet”, showed the party as “Registrų Centras”, the generic label “Insufficient technical and organisational measures to ensure information security”, a link to the CMS Enforcement Tracker entry and, for the regulator's document, the button “The regulator’s decision”.",
+   "what_it_says_now": "The page now gives Fino's own summary read in the regulator's official summary: a July 2020 incident disrupted 22 registers and information systems that the state enterprise managed as controller, processor or both; it had failed to ensure their ongoing integrity, availability and resilience and to restore access to the data within the legal time, and the VDAI fined it EUR 15,000 (unchanged) in February 2021 under Art. 32(1)(b) and (c). The party is shown as VĮ Registrų centras, as in the regulator's summary; the words under the date read “Month only in the regulator’s summary” and the fine print now says “Date from the regulator’s summary; CMS gives 2 March 2021” (it said “regulator’s decision”). The generic label and the CMS link are gone, and the button to the regulator's document now reads “The regulator’s summary”. The “Source” label in the page header reads “Read in the regulator’s summary” instead of “Not read yet”.",
+   "evidence_url": "https://vdai.lrv.lt/uploads/vdai/documents/files/Registru%20centras%20(viesasis)%202021.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1258",
+   "date": "2026-12-09",
+   "fino_id": "2022/LT/001",
+   "page_url": "https://finoprivacy.com/decisions/2022-LT-001.html",
+   "what_was_wrong": "The page was a tracker page: it said “Nobody has summarised this decision yet”, named the company (taken from the tracker; the regulator's summary does not name it), showed the generic label “Insufficient legal basis for data processing”, the category “Unlawful processing”, the articles Arts 13(1), 13(2), 30(1), 30(3), 35(1), 35(3), 5(1)(a) and 9(1), and a link to the CMS Enforcement Tracker entry and, for the regulator's document, the button “The regulator’s decision”.",
+   "what_it_says_now": "The page now gives Fino's own summary read in the regulator's official summary, which does not name the company: the VDAI inspected a sports club after an individual reported that declining biometric processing prevented them from using the club, found that the self-service terminal offered biometric identification as the only way in so consent was not free, that new members were given no privacy information at the terminal, and that the operator of four clubs had made no data protection impact assessment and kept no records, and fined it EUR 6,000 (unchanged). The party is now shown as “Organisation (sports club operator)” and the company name is gone from the page, its title, the cards of other pages and the data. The articles shown are Arts 5(1)(a), 9(1), 13(1), 13(2), 30(1), 35(1) and 35(3)(b); the summary mentions Art. 30(3) and Art. 30(5) only in its overview and explanation, and a note on the page says so. The generic label and the category “Unlawful processing” are no longer shown, and the page is no longer listed under the fines-list topic “Legal basis” (no breach of Art. 6 was found). The CMS link is gone, and the button to the regulator's document now reads “The regulator’s summary”. The “Source” label in the page header reads “Read in the regulator’s summary” instead of “Not read yet”.",
+   "evidence_url": "https://vdai.lrv.lt/uploads/vdai/documents/files/2022-12-22%20Sprendimas%20sporto%20klube%20biometriniai%2C%20bauda.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1259",
+   "date": "2026-12-09",
+   "fino_id": "2026/LT/005",
+   "page_url": "https://finoprivacy.com/decisions/2026-LT-005.html",
+   "what_was_wrong": "The page showed a GDPRhub summary (a company providing AI powered reports of the “online presence” of data subjects failed to give access to their data), the credit line “Summary from GDPRhub (noyb), written by its volunteers, not by Fino. CC BY-NC-SA 4.0.”, a link to the GDPRhub entry, the day 15 May 2026, the party as “UAB Whitebridge.ai” and the reference 3R-882.",
+   "what_it_says_now": "The page now gives Fino's own summary read in the VDAI's decision: the company said it had missed an access request amid the volume of its general inbox; the VDAI found the complaint justified, found violations of Arts 12(3) and 15(1) because no reply came by the one-month deadline or by the time of the decision, and ordered it to fulfil the request within one month of receiving the decision. It no longer says what the company's service is (the decision extract does not). No fine is shown; the outcome stays “Violation found”. The reference now reads 3R-882 (2.13-1.E) (the digits 882 come from the regulator's file name and list; the extract leaves them blank) and the party is spelled as in the decision (UAB Whitebridge ai). The date is shown as May 2026, as printed in the decision extract, instead of 15 May 2026; the words under the date read “Day omitted from the decision extract”, and a note says that the regulator's list of decisions shows the file as dated 15 May 2026 but the day is not in the decision text. The GDPRhub credit line and link are gone. The “Source” label in the page header reads “Read in the original” instead of “Summary only”.",
+   "evidence_url": "https://vdai.lrv.lt/public/canonical/1779773126/1413/2026-05-15%20sprendimas%20Nr.%203R-882%20(2.13-1.E).pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1260",
+   "date": "2026-12-09",
+   "fino_id": null,
+   "page_url": "https://finoprivacy.com/fines.html",
+   "what_was_wrong": "The \"Related decisions\" or \"Similar decisions\" section of 11 other pages (2020/LT/001, 2021/LT/001, 2021/LT/004, 2024/LT/002, 2025/LT/002, 2025/LT/005, 2025/LT/007, 2025/LT/012, 2026/LT/001, 2026/LT/003, 2026/LT/004) was updated. Each card in these lists shows a related decision’s party label, year, whether it has a fine, and an abbreviated list of its articles; it shows no outcome. The cards are rebuilt from the data: where a list shows one of the six decisions corrected in this release, the card now shows that decision’s corrected articles and party label (for example “UAB MisterTango” instead of “Payment service provider UAB MisterTango”, and “Organisation (sports club operator)” instead of the company’s name). The home-page search no longer lists the words “ai algorithm profiling” for 2026/LT/005 (“ai” is part of the company’s name). On the page of 2025/LT/012 the Similar decisions card that showed the sports-club case under the company’s name (2022/LT/001) now shows a different decision (Vinted, 2026/LT/009). The topic “Cookies and online tracking” of the fines list and of the Similar fines tool no longer includes 23 other pages whose only match was a mention of biometric fingerprints (fingerprint scans of employees, customers or travellers, and in one case a database of offenders’ fingerprints), not a cookie or online tracking (2019/NL/002, 2019/RO/001, 2019/RO/002, 2020/IS/008, 2021/FR/023, 2022/IT/020, 2022/IT/021, 2022/IT/042, 2023/IT/023, 2023/IT/052, 2024/BE/039, 2024/ES/002, 2024/ES/106, 2024/ES/129, 2024/ES/164, 2025/IT/064, 2025/PL/007, 2025/SE/006, 2026/HR/004, 2026/IT/024, 2026/RO/035, 2026/SE/004, ND/ES/039); the topic still holds the pages that mention cookies, tracking pixels or browser or device fingerprinting. The Lithuania country page (its count of decisions read in an official document and its list) and the filters on the fines list also now show the corrected rows of these six decisions (date, articles, party label, topics).",
+   "what_it_says_now": "The sections now follow the data of this release.",
+   "evidence_url": "https://vdai.lrv.lt/uploads/vdai/documents/files/Mokejimo%20inciavimo%20paslaugos%20(privatusis)%202019(1).pdf",
    "reported_by": "Fino check",
    "credit": null
   }
