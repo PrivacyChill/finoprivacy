@@ -4,7 +4,7 @@
   "purpose": "Corrections recorded since 5 November 2026, so a reader can see what changed and why. The list says nothing about errors that have not been found or recorded. The Fino connector's corrections() tool returns this list unchanged.",
   "version": 2,
   "updated": "2026-12-09",
-  "status": "1260 corrections are recorded. The list shows only the errors Fino found or was told about, so a page that is not on it is not proven correct: write to hello@finoprivacy.com and quote the decision number.",
+  "status": "1273 corrections are recorded. The list shows only the errors Fino found or was told about, so a page that is not on it is not proven correct: write to hello@finoprivacy.com and quote the decision number.",
   "fields": {
    "id": "Running number, C-0001 and up",
    "date": "Day the correction went live (YYYY-MM-DD)",
@@ -13875,6 +13875,149 @@
    "what_was_wrong": "The \"Related decisions\" or \"Similar decisions\" section of 11 other pages (2020/LT/001, 2021/LT/001, 2021/LT/004, 2024/LT/002, 2025/LT/002, 2025/LT/005, 2025/LT/007, 2025/LT/012, 2026/LT/001, 2026/LT/003, 2026/LT/004) was updated. Each card in these lists shows a related decision’s party label, year, whether it has a fine, and an abbreviated list of its articles; it shows no outcome. The cards are rebuilt from the data: where a list shows one of the six decisions corrected in this release, the card now shows that decision’s corrected articles and party label (for example “UAB MisterTango” instead of “Payment service provider UAB MisterTango”, and “Organisation (sports club operator)” instead of the company’s name). The home-page search no longer lists the words “ai algorithm profiling” for 2026/LT/005 (“ai” is part of the company’s name). On the page of 2025/LT/012 the Similar decisions card that showed the sports-club case under the company’s name (2022/LT/001) now shows a different decision (Vinted, 2026/LT/009). The topic “Cookies and online tracking” of the fines list and of the Similar fines tool no longer includes 23 other pages whose only match was a mention of biometric fingerprints (fingerprint scans of employees, customers or travellers, and in one case a database of offenders’ fingerprints), not a cookie or online tracking (2019/NL/002, 2019/RO/001, 2019/RO/002, 2020/IS/008, 2021/FR/023, 2022/IT/020, 2022/IT/021, 2022/IT/042, 2023/IT/023, 2023/IT/052, 2024/BE/039, 2024/ES/002, 2024/ES/106, 2024/ES/129, 2024/ES/164, 2025/IT/064, 2025/PL/007, 2025/SE/006, 2026/HR/004, 2026/IT/024, 2026/RO/035, 2026/SE/004, ND/ES/039); the topic still holds the pages that mention cookies, tracking pixels or browser or device fingerprinting. The Lithuania country page (its count of decisions read in an official document and its list) and the filters on the fines list also now show the corrected rows of these six decisions (date, articles, party label, topics).",
    "what_it_says_now": "The sections now follow the data of this release.",
    "evidence_url": "https://vdai.lrv.lt/uploads/vdai/documents/files/Mokejimo%20inciavimo%20paslaugos%20(privatusis)%202019(1).pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1261",
+   "date": "2026-12-09",
+   "fino_id": "2025/SI/001",
+   "page_url": "https://finoprivacy.com/decisions/2025-SI-001.html",
+   "what_was_wrong": "The page was a tracker page: it said “Nobody has summarised this decision yet”, named the party with a company name taken from the CMS Enforcement Tracker (the regulator’s decision names no party), showed the generic label “Insufficient legal basis for data processing”, the Source label “Not read yet”, the reference “Not recorded” and a CMS Enforcement Tracker link.",
+   "what_it_says_now": "The page now gives Fino's own summary read in the Slovenian Information Commissioner's decision: a person acting for an organisation installed software that continuously recorded an employee's activity on a work computer (work material and private information, including social media, emails, browsing and audio of conversations); the Commissioner found no lawful basis and held both the organisation and the responsible individual liable, fining the organisation EUR 71,474 (unchanged) and the individual EUR 4,000. The party is shown as “Organisation (employer)” and the company name is gone from the page and the data. The generic label is no longer shown, the Source label reads “Read in the original”, the reference reads 0609-102/2025/10 and the CMS link is gone. The summary credit now reads “Summary by Fino, read in the regulator’s own decision. Every fact here was checked word for word against it (2026-12-09).”",
+   "evidence_url": "https://www.ip-rs.si/go?u=%2Ffileadmin%2Fuser_upload%2Fdocx%2FSUVP%2F0609_102_2025_10_odlo%C4%8Dba+o+prekr%C5%A1ku_5_6+SUVP_10122025.docx",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1262",
+   "date": "2026-12-09",
+   "fino_id": "2025/SI/011",
+   "page_url": "https://finoprivacy.com/decisions/2025-SI-011.html",
+   "what_was_wrong": "The page was a tracker page: it said “Nobody has summarised this decision yet”, showed the sector “Accommodation and Hospitality”, the generic label “Insufficient legal basis for data processing”, the article “Art. 6 Lawfulness of processing” without a paragraph, the Source label “Not read yet”, the reference “Not recorded” and a CMS Enforcement Tracker link.",
+   "what_it_says_now": "The page now gives Fino's own summary read in the decision: a sole trader used video surveillance in a part of a rented apartment where tenants lived; the Commissioner found no lawful basis, in violation of Articles 5(1)(a) and 6(1) GDPR, and fined the trader EUR 16,000 (unchanged), with EUR 1,600 in court fees. The article is shown as Art. 6(1), the sector as Real Estate (residential letting), the party stays “Sole trader (landlord)” and the page is now listed under the fines-list topic “Cameras and CCTV”. The generic label is no longer shown, the Source label reads “Read in the original”, the reference reads 0609-91/2024/16 and the CMS link is gone. The summary credit now reads “Summary by Fino, read in the regulator’s own decision. Every fact here was checked word for word against it (2026-12-09).”",
+   "evidence_url": "https://www.ip-rs.si/go?u=%2Ffileadmin%2Fuser_upload%2Fdocx%2FSUVP%2F0609+91+2024+16_odlo%C4%8Dba+o+prekr%C5%A1ku_globa_kr%C5%A1itev+5+in+6+%C4%8Dlen+SUVP.odt",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1263",
+   "date": "2026-12-09",
+   "fino_id": "2024/SI/005",
+   "page_url": "https://finoprivacy.com/decisions/2024-SI-005.html",
+   "what_was_wrong": "The page showed a GDPRhub summary (“The DPA decided that both responsible person of a legal entity and the legal entity are held liable for processing of personal data of former employees without their consent”) with the credit “Summary from GDPRhub (noyb), written by its volunteers, not by Fino. CC BY-NC-SA 4.0.”, the party “Company”, no sector, the category “Unlawful processing”, the article “Art. 6 Lawfulness of processing 6(1)(a)”, the Source label “Summary only”, a GDPRhub link and a Similar decisions section.",
+   "what_it_says_now": "The page now gives Fino's own summary read in the decision: after two employees left, the organisation's responsible person kept their email addresses active and had the service provider forward all incoming mail to her own address; the Commissioner found two unlawful processing offences under Article 8(1) of the former Slovenian Personal Data Protection Act (ZVOP-1), one for each former employee, and imposed a combined fine of EUR 6,255 on the organisation (unchanged) and EUR 300 on the responsible person, with half payable if the party gives no notice of seeking judicial protection. The party is shown as “Organisation (employer)” and the sector as Employment. The decision is under ZVOP-1, so no GDPR article or category is shown and a note on the page names the Act (the page is no longer listed under the fines-list topic “Legal basis”, and the page has no Similar decisions section); the Source label reads “Read in the original” and the GDPRhub link is gone. The reference stays 0609-6/2024/7. The summary credit now reads “Summary by Fino, read in the regulator’s own decision. Every fact here was checked word for word against it (2026-12-09).” The credit also says that the regulator’s March 2024 collection contains the decision under that reference.",
+   "evidence_url": "https://www.ip-rs.si/fileadmin/user_upload/zip/Ponovna_uporaba/2024/Marec/Odlocbe_ZP-Marec%202024.zip",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1264",
+   "date": "2026-12-09",
+   "fino_id": "2026/SI/001",
+   "page_url": "https://finoprivacy.com/decisions/2026-SI-001.html",
+   "what_was_wrong": "The page was a tracker page: it said “Nobody has summarised this decision yet”, showed the party as “Sole trader”, the generic label “Non-compliance with general data processing principles”, the Source label “Not read yet”, the reference “Not recorded” and a CMS Enforcement Tracker link.",
+   "what_it_says_now": "The page now gives Fino's own summary read in the decision: a sole trader emailed a court document containing individuals' names, identifying them as victims, to unauthorised recipients; the Commissioner found the information irrelevant to the request to postpone a hearing and an infringement of data minimisation. Because the sole trader had ceased trading, the EUR 5,600 fine (unchanged) was imposed on the individual who had operated the business, with a EUR 560 court fee. The party is now shown as “Private person (former sole trader)”. The generic label is no longer shown, the Source label reads “Read in the original”, the reference reads 0609-93/2025/15 and the CMS link is gone. The summary credit now reads “Summary by Fino, read in the regulator’s own decision. Every fact here was checked word for word against it (2026-12-09).”",
+   "evidence_url": "https://www.ip-rs.si/go?u=%2Ffileadmin%2Fuser_upload%2Fdocx%2FSUVP%2F0609_93_2025_15.docx",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1265",
+   "date": "2026-12-09",
+   "fino_id": "2025/SI/008",
+   "page_url": "https://finoprivacy.com/decisions/2025-SI-008.html",
+   "what_was_wrong": "The page was a tracker page: it said “Nobody has summarised this decision yet”, showed the generic label “Insufficient technical and organisational measures to ensure information security”, the Source label “Not read yet”, the reference “Not recorded” and a CMS Enforcement Tracker link.",
+   "what_it_says_now": "The page now gives Fino's own summary read in the decision: when an application went live, the employee responsible for developing and testing it did not restrict access to the server through the application programming interface, leaving the names, telephone numbers and email addresses of about 100,000 users open; the Commissioner found violations of Article 32 GDPR and fined the organisation EUR 4,820 (unchanged) and the responsible employee EUR 200. The generic label is no longer shown, the Source label reads “Read in the original”, the reference reads 0609-35/2025/9, the page is now also listed under the fines-list topic “Staff data” and the CMS link is gone. The summary credit now reads “Summary by Fino, read in the regulator’s own decision. Every fact here was checked word for word against it (2026-12-09).”",
+   "evidence_url": "https://www.ip-rs.si/go?u=%2Ffileadmin%2Fuser_upload%2Fdocx%2FSUVP%2F0609_35_2025_9_odlo%C4%8Dba+po+ZP-1_Globa_96+%C4%8Dlen+ZVOP-2.docx",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1266",
+   "date": "2026-12-09",
+   "fino_id": "2026/SI/007",
+   "page_url": "https://finoprivacy.com/decisions/2026-SI-007.html",
+   "what_was_wrong": "The page showed a GDPRhub summary (“The DPA fined a processor tasked with the maintenance of an online store €2,802 because of its failure to ensure the security of processing on the store.”) with the GDPRhub credit line, the party “Company (online shop services)”, the day “1 May 2026”, no sector, the Source label “Summary only” and a GDPRhub link.",
+   "what_it_says_now": "The page now gives Fino's own summary read in the decision: an organisation maintained an online shop as a processor, failed to take adequate measures against a known security flaw, and an attacker used the flaw to place malicious elements in the checkout page; the Commissioner found a violation of Article 32 GDPR and fined the maintenance provider EUR 2,802 (unchanged). The date “1 May 2026” is gone: the decision's date line is blank (“Datum: …”) and 1 May 2026 came from the earlier record, not from the decision, so the page now says “Date not published — The original states no date.” and the cards of other pages show “No date”. The party is shown as “Organisation (online shop maintenance provider)” and the sector as Industry and Commerce; the Source label reads “Read in the original” and the GDPRhub link is gone. The reference stays 0609-42/2026/7. The summary credit now reads “Summary by Fino, read in the regulator’s own decision. Every fact here was checked word for word against it (2026-12-09).” The credit also says that the regulator’s May 2026 collection contains the decision under that reference.",
+   "evidence_url": "https://www.ip-rs.si/fileadmin/user_upload/zip/Ponovna_uporaba/2026/Maj/maj%202026_zp.zip",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1267",
+   "date": "2026-12-09",
+   "fino_id": "2026/SI/008",
+   "page_url": "https://finoprivacy.com/decisions/2026-SI-008.html",
+   "what_was_wrong": "The page showed a GDPRhub summary (“The DPA fined a company €1,282 for a failure to conclude a data processing agreement required under Article 28(3) GDPR with its processor.”) with the credit “Summary from the GDPRhub page for this decision, written by its volunteers, not by Fino. CC BY-NC-SA 4.0.”, the date “2026” with the caption “Exact date not published”, the generic label “Insufficient data processing agreement”, the Source label “Summary only”, the reference “Not recorded” and links to the CMS Enforcement Tracker and GDPRhub.",
+   "what_it_says_now": "The page now gives Fino's own summary read in the decision: a service provider processed employees' personal data for an unnamed legal entity; the Commissioner found that the entity's legal representative had failed to ensure a valid contract governing that processing, as Article 28(3) GDPR requires, held the entity liable and imposed a fine of EUR 1,282 (unchanged) and a EUR 128 court fee; half the fine may be paid within the stated period if the entity gives no notice of seeking judicial review. The year 2026 is gone: the decision's date line is blank (“Datum: …”), so the page says “Date not published — The original states no date.”. The reference reads 0609-41/2026/7, the generic label is no longer shown, the Source label reads “Read in the original”, the page is now also listed under the fines-list topic “Staff data”, and the CMS and GDPRhub links are gone. The summary credit now reads “Summary by Fino, read in the regulator’s own decision. Every fact here was checked word for word against it (2026-12-09).” The credit also says that the regulator’s June 2026 collection contains the decision under that reference.",
+   "evidence_url": "https://www.ip-rs.si/fileadmin/user_upload/zip/Ponovna_uporaba/2026/Junij/junij-2026-zp-odlocbe.zip",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1268",
+   "date": "2026-12-09",
+   "fino_id": "2025/SI/003",
+   "page_url": "https://finoprivacy.com/decisions/2025-SI-003.html",
+   "what_was_wrong": "The page was a tracker page: it said “Nobody has summarised this decision yet”, showed the generic label “Insufficient technical and organisational measures to ensure information security”, the Source label “Not read yet”, the reference “Not recorded” and a CMS Enforcement Tracker link.",
+   "what_it_says_now": "The page now gives Fino's own summary read in the decision: an employee left a work laptop with personal data unsecured, so until it was returned an unauthorised person could have accessed the data; the Commissioner found that the organisation had not put in place technical or organisational measures to protect its confidentiality and integrity and fined the organisation EUR 1,000 (unchanged) and the responsible employee EUR 300. The generic label is no longer shown, the Source label reads “Read in the original”, the reference reads 0609-128/2025/6, the page is now also listed under the fines-list topic “Staff data” and the CMS link is gone. The summary credit now reads “Summary by Fino, read in the regulator’s own decision. Every fact here was checked word for word against it (2026-12-09).”",
+   "evidence_url": "https://www.ip-rs.si/go?u=%2Ffileadmin%2Fuser_upload%2Fdocx%2FSUVP%2F0609_128_2025_6_odlo%C4%8Dba+ZP-1_GLOBA_%C4%8Dlen+96+ZVOP-2_01122025.docx",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1269",
+   "date": "2026-12-09",
+   "fino_id": "2025/SI/012",
+   "page_url": "https://finoprivacy.com/decisions/2025-SI-012.html",
+   "what_was_wrong": "The page was a tracker page: it said “Nobody has summarised this decision yet”, showed the party as “Sole trader”, the generic label “Insufficient legal basis for data processing”, the categories “Data principles” and “Unlawful processing”, the articles Art. 5(1)(a) and Art. 5(1)(e) of the GDPR, the Source label “Not read yet”, the reference “Not recorded”, a CMS Enforcement Tracker link and a Similar decisions section.",
+   "what_it_says_now": "The page now gives Fino's own summary read in the decision: from late December 2021 to 4 March 2022 a sole trader published a woman's first and last name next to a book title on a website despite an express contractual prohibition; the Commissioner found no legal basis or consent, an infringement of Article 8 of the former Slovenian Personal Data Protection Act (ZVOP-1), and, because the business had ceased by then, imposed EUR 1,000 (unchanged) and a EUR 100 court fee on the individual who had operated it. The party is shown as “Private person (former sole trader)”. The decision is under ZVOP-1, so the two GDPR articles, the two categories and the generic label are no longer shown and a note on the page names the Act (the page is no longer listed under the fines-list topic “Legal basis”, and it has no Similar decisions section). The Source label reads “Read in the original”, the reference reads 0609-35/2024/6 and the CMS link is gone. The summary credit now reads “Summary by Fino, read in the regulator’s own decision. Every fact here was checked word for word against it (2026-12-09).”",
+   "evidence_url": "https://www.ip-rs.si/go?u=%2Ffileadmin%2Fuser_upload%2Fdocx%2FSUVP%2F0609_35_2024_6_Globa+po+ZP-1_83+clen_5+odstavek_tocka+a.odt",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1270",
+   "date": "2026-12-09",
+   "fino_id": "2025/SI/006",
+   "page_url": "https://finoprivacy.com/decisions/2025-SI-006.html",
+   "what_was_wrong": "The page was a tracker page: it said “Nobody has summarised this decision yet”, showed the generic label “Insufficient cooperation with supervisory authority”, the category “Cooperation with the DPA”, the Source label “Not read yet”, the reference “Not recorded” and a CMS Enforcement Tracker link.",
+   "what_it_says_now": "The page now gives Fino's own summary read in the decision: a sole trader did not respond to a request from the Slovenian Information Commissioner within the ten days allowed; the Commissioner found a violation of the duty to cooperate under Article 31 GDPR and fined the trader EUR 500 (unchanged) with a EUR 50 court fee. The generic label and the category are no longer shown on the page (the page stays under the fines-list topic “Cooperation with the regulator” through Article 31), the Source label reads “Read in the original”, the reference reads 0609-97/2024/2 and the CMS link is gone. The summary credit now reads “Summary by Fino, read in the regulator’s own decision. Every fact here was checked word for word against it (2026-12-09).”",
+   "evidence_url": "https://www.ip-rs.si/go?u=%2Ffileadmin%2Fuser_upload%2Fdocx%2FSUVP%2F0609_97_2024_2_odlo%C4%8Dba+po+ZP_GLOBA_83%284%29+GDPR_13082025.docx",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1271",
+   "date": "2026-12-09",
+   "fino_id": "2023/SI/001",
+   "page_url": "https://finoprivacy.com/decisions/2023-SI-001.html",
+   "what_was_wrong": "The page showed a GDPRhub summary (“The Slovenian DPA fined a perpetrator €320 for examining and taking photos of data subjects’ identity cards without any legal basis.”) with the GDPRhub credit line, no sector, no article (“The source doesn’t list which GDPR articles were involved.”), the Source label “Summary only” and a GDPRhub link.",
+   "what_it_says_now": "The page now gives Fino's own summary read in the decision: a private individual inspected and photographed eight people's identity cards with a phone; the Commissioner found eight offences under the Slovenian Identity Card Act (ZOIzk-1, Article 4(4)) because the individual had no authority to check the cardholders' identity or citizenship, assessed EUR 200 for each and imposed a single fine of EUR 320 (unchanged) and a EUR 40 court fee. The party stays “Private person”, the sector is now Individuals and Private Associations, and the note about articles now names the Act (Article 27(3) with Article 27(1), point 2, governs the penalty; it is not a GDPR decision). The Source label reads “Read in the original” and the GDPRhub link is gone. The reference stays 0603-99/2021/4. The summary credit now reads “Summary by Fino, read in the regulator’s own decision. Every fact here was checked word for word against it (2026-12-09).” The credit also says that the regulator’s March 2023 collection contains the decision under that reference.",
+   "evidence_url": "https://www.ip-rs.si/fileadmin/user_upload/zip/Ponovna_uporaba/2023/Marec/Marec_2023-Odlocbe_ZP.zip",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1272",
+   "date": "2026-12-09",
+   "fino_id": "2026/SI/006",
+   "page_url": "https://finoprivacy.com/decisions/2026-SI-006.html",
+   "what_was_wrong": "The page showed a GDPRhub summary (“The DPA fined a police officer €200 for unlawfully accessing the data of a data subject for purposes unrelated to their work duties.”) with the GDPRhub credit line, the party “Public official (police officer)”, no sector, the Source label “Summary only” and a GDPRhub link.",
+   "what_it_says_now": "The page now gives Fino's own summary read in the decision: a state-body employee used a personal password to retrieve and view one person's offence records although the employee had no role in any proceeding involving that person; the Commissioner found no lawful basis and a use incompatible with the purposes for which the records were collected, held the employee liable as the responsible person of the state body and imposed EUR 200 (unchanged) and a EUR 40 court fee; the employee could pay EUR 100 within the prescribed period if no request for judicial review was notified. The party is now shown as “Public official (state-body employee)”, because the decision does not say what the job was (“police officer” came from GDPRhub), and the sector as Public Sector and Education. The Source label reads “Read in the original” and the GDPRhub link is gone. The reference stays 0609-143/2025/4. The summary credit now reads “Summary by Fino, read in the regulator’s own decision. Every fact here was checked word for word against it (2026-12-09).” The credit also says that the regulator’s February 2026 collection contains the decision under that reference.",
+   "evidence_url": "https://www.ip-rs.si/fileadmin/user_upload/zip/Ponovna_uporaba/2026/Februar/februar%202026_zp.zip",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1273",
+   "date": "2026-12-09",
+   "fino_id": null,
+   "page_url": "https://finoprivacy.com/fines.html",
+   "what_was_wrong": "The \"Related decisions\" or \"Similar decisions\" section of 26 other Slovenian pages (2020/SI/018, 2020/SI/021, 2020/SI/023, 2020/SI/026, 2020/SI/027, 2021/SI/001, 2021/SI/002, 2021/SI/007, 2021/SI/010, 2021/SI/013, 2021/SI/015, 2021/SI/016, 2022/SI/001, 2022/SI/004, 2023/SI/002, 2023/SI/004, 2023/SI/005, 2024/SI/007, 2025/SI/009, 2025/SI/013, 2025/SI/016, 2025/SI/017, 2026/SI/005, ND/SI/006, ND/SI/009, ND/SI/011) was updated, and so were the figures and filters that follow the data. Each card in these lists shows a related decision’s party label, year (or “No date”), whether it has a fine, and an abbreviated list of its articles; it shows no outcome. The cards are rebuilt from the data: 20 pages (2020/SI/018, 2020/SI/021, 2020/SI/023, 2020/SI/026, 2020/SI/027, 2021/SI/001, 2021/SI/002, 2021/SI/007, 2021/SI/010, 2021/SI/015, 2022/SI/001, 2022/SI/004, 2023/SI/002, 2023/SI/005, 2024/SI/007, 2025/SI/013, 2025/SI/016, 2025/SI/017, ND/SI/006, ND/SI/011) list 2026/SI/006, whose card now reads “Public official (state-body employee)” instead of “Public official (police officer)”; five pages (2021/SI/002, 2022/SI/001, 2024/SI/007, 2026/SI/005, ND/SI/009) list 2026/SI/001, whose card now reads “Private person (former sole trader)” instead of “Sole trader”; on 2021/SI/013, 2021/SI/016 and 2023/SI/004 the Similar decisions card for 2026/SI/007 (“Company (online shop services)”, 2026, EUR 2,802) now shows 2025/SI/008 (Organisation, 2025, EUR 4,820, Art. 32); on 2025/SI/009 the card for 2026/SI/008 now reads “No date” instead of 2026. On the pages of the release itself, 2025/SI/003 and 2025/SI/008 list 2026/SI/007 as “Organisation (online shop maintenance provider)”, “No date”, EUR 2,802. The fines list and the Similar fines tool follow the corrected rows: the topic “Legal basis” no longer includes 2024/SI/005 and 2025/SI/012 (no GDPR article is shown for them), “Cameras and CCTV” now includes 2025/SI/011, and “Staff data” now includes 2025/SI/001, 2025/SI/003, 2025/SI/008, 2026/SI/006 and 2026/SI/008; the dates of 2026/SI/007 and 2026/SI/008 are blank in the list and the tool, and the party labels follow the pages above. The home-page search words of these pages follow the new text (for example “cctv camera video” for 2025/SI/011), and the generic violation labels are no longer searched. Because 2024/SI/005 and 2025/SI/012 now show no GDPR article, the figures that count decisions citing an article went down by one: Article 5 (2,274 decisions, 1,747 fines; the glossary entries that point to Article 5 follow), Article 6 (1,558 decisions), and “4,507 decisions name at least one article” on the GDPR page. The Slovenia country page and the countries index follow the data too: Slovenia’s latest dated decision moves from 1 May 2026 to 15 April 2026 and the number of decisions with no date from 4 to 6 (2026/SI/007 and 2026/SI/008 are now undated), the 2026 year filter drops from 8 to 6, the sector options now read Employment (3), Individuals and Private Associations (4), Industry and Commerce (2), Public Sector and Education (1) and Real Estate (1) in place of Accommodation and Hospitality (1), Employment (2), Individuals and Private Associations (3) and Industry and Commerce (1), the Article 5 and Article 6 counts fall from 26 to 25 and from 44 to 43, and the category counts Data principles and Unlawful processing fall from 26 to 25 and from 19 to 17. The decision lists on the Slovenia page show the corrected party labels and no longer show the generic violation labels, and the Biggest-fine line on the regulators page now reads “Organisation (employer) · 2025” instead of naming the company from the tracker. The count of decisions read in an official document is now 3,004 (front page, About page, llms.txt) and the Slovenia country page shows 62 of its 106 decisions read, up from 50; the fines and their totals are unchanged.",
+   "what_it_says_now": "The sections, filters and figures now follow the data of this release.",
+   "evidence_url": "https://www.ip-rs.si/go?u=%2Ffileadmin%2Fuser_upload%2Fdocx%2FSUVP%2F0609_102_2025_10_odlo%C4%8Dba+o+prekr%C5%A1ku_5_6+SUVP_10122025.docx",
    "reported_by": "Fino check",
    "credit": null
   }
