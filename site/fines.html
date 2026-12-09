@@ -439,12 +439,12 @@ function reducedNote(c) {
   if (!c.red_before) return '';
   const from = eur(c.red_before), to = eur(c.fine_eur), pay = c.red_flags.includes('p'), adm = c.red_flags.includes('a'), no = c.red_flags.includes('n');
   const who = party(c).person ? 'the person fined' : ({ 'Public body': 'the public body', Association: 'the association', Organisation: 'the organisation', 'Small business': 'the business', Partnership: 'the partnership' })[c.who] || 'the company', Who = who[0].toUpperCase() + who.slice(1);
-  const law1 = 'Spanish law (Art. 85 LPACAP) gives at least 20% off for paying before the decision and at least 20% more for admitting the breach';
+  const law1 = 'Spanish law (Art. 85 LPACAP) gives at least 20% off for paying before the decision and at least 20% more for admitting the breach, on condition that any administrative challenge to the fine is given up';
   const law = law1 + '; the AEPD gave 20% for each';
   if (c.red_pct === 40 && pay && adm) return `${Who} paid early and admitted the breach, so the ${from} fine was cut by 40% to ${to}. ${law}.`;
   if (c.red_pct === 40 && !adm) return `The ${from} fine was cut by 40% to ${to}, using both reductions. ${law}.`;
   if (c.red_pct === 40) return `The ${from} fine was cut by 40% to ${to}${pay ? `, after ${who} paid early` : `, after ${who} admitted the breach`}. ${law}.`;
-  if (c.red_pct === 20 && no) return `The ${from} fine was cut by 20% to ${to}${pay ? `, after ${who} paid early without admitting the breach` : `, without ${who} admitting the breach`}. ${law1}; only the first applied.`;
+  if (c.red_pct === 20 && no) return `The ${from} fine was cut by 20% to ${to}${pay ? `, after ${who} paid early, with no acknowledgement of responsibility recorded` : `, with no acknowledgement of responsibility by ${who} recorded`}. ${law1}; only the first applied.`;
   if (c.red_pct === 20 && pay && !adm) return `${Who} paid early, so the ${from} fine was cut to ${to} (the 20% reduction for paying before the decision: Art. 85(3) LPACAP gives at least 20% off, on condition that any administrative challenge to the fine is given up; the AEPD gave 20%).`;
   return `The ${from} fine was cut by ${c.red_pct}% to ${to}. ${law1}.`;
 }

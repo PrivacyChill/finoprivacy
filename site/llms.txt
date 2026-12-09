@@ -4,7 +4,7 @@
 
 Facts about the data:
 
-- Sources: the CMS Enforcement Tracker and GDPRhub (noyb), both CC BY-NC-SA 4.0, and Fino's own readings of official documents (3,004 decisions read), with duplicates merged. Nearly every decision links to the regulator's original.
+- Sources: the CMS Enforcement Tracker and GDPRhub (noyb), both CC BY-NC-SA 4.0, and Fino's own readings of official documents (3,036 decisions read), with duplicates merged. Nearly every decision links to the regulator's original.
 - Each decision has a permanent page at https://finoprivacy.com/decisions/<case number>.html, for example https://finoprivacy.com/decisions/ND-ES-105.html. The case number (e.g. ND/ES/105) is Fino's own: year / country code / number.
 - Fines in other currencies are converted to euro at the European Central Bank rate of the decision date and marked as estimates (≈).
 - Private individuals are never named; they are described (for example "Doctor").
@@ -32,7 +32,7 @@ Facts about the data:
 ## The GDPR
 
 - [The full text, 99 articles and 173 recitals](https://finoprivacy.com/gdpr/)
-- [Article 5: Principles relating to processing of personal data](https://finoprivacy.com/gdpr/article-5.html): 2,274 decisions cite it
+- [Article 5: Principles relating to processing of personal data](https://finoprivacy.com/gdpr/article-5.html): 2,265 decisions cite it
 - [Article 6: Lawfulness of processing](https://finoprivacy.com/gdpr/article-6.html): 1,558 decisions cite it
 - [Article 7: Conditions for consent](https://finoprivacy.com/gdpr/article-7.html): 171 decisions cite it
 - [Article 9: Processing of special categories of personal data](https://finoprivacy.com/gdpr/article-9.html): 353 decisions cite it
@@ -45,8 +45,8 @@ Facts about the data:
 - [Article 24: Responsibility of the controller](https://finoprivacy.com/gdpr/article-24.html): 269 decisions cite it
 - [Article 25: Data protection by design and by default](https://finoprivacy.com/gdpr/article-25.html): 312 decisions cite it
 - [Article 28: Processor](https://finoprivacy.com/gdpr/article-28.html): 204 decisions cite it
-- [Article 32: Security of processing](https://finoprivacy.com/gdpr/article-32.html): 929 decisions cite it
-- [Article 58: Powers](https://finoprivacy.com/gdpr/article-58.html): 289 decisions cite it
+- [Article 32: Security of processing](https://finoprivacy.com/gdpr/article-32.html): 928 decisions cite it
+- [Article 58: Powers](https://finoprivacy.com/gdpr/article-58.html): 288 decisions cite it
 
 ## The AI Act
 
@@ -134,7 +134,7 @@ Facts about the data:
 - [Romania](https://finoprivacy.com/countries/romania/): 312 decisions, about €2.4 million in 310 fines with a published amount
 - [Slovakia](https://finoprivacy.com/countries/slovakia/): 13 decisions, €139,800 in 8 fines with a published amount, and 4 more fines with no published amount
 - [Slovenia](https://finoprivacy.com/countries/slovenia/): 106 decisions, €216,388 in 24 fines with a published amount
-- [Spain](https://finoprivacy.com/countries/spain/): 1,337 decisions, €174.3 million in 1,225 fines with a published amount
+- [Spain](https://finoprivacy.com/countries/spain/): 1,337 decisions, €174.2 million in 1,225 fines with a published amount
 - [Sweden](https://finoprivacy.com/countries/sweden/): 87 decisions, about €32.4 million in 48 fines with a published amount
 - [Switzerland](https://finoprivacy.com/countries/switzerland/): 4 decisions, no fine amount
 - [United Kingdom](https://finoprivacy.com/countries/united-kingdom/): 110 decisions, about €122.6 million in 71 fines with a published amount
