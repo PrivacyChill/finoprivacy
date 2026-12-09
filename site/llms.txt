@@ -4,11 +4,11 @@
 
 Facts about the data:
 
-- Sources: the CMS Enforcement Tracker and GDPRhub (noyb), both CC BY-NC-SA 4.0, and Fino's own readings of official documents (2,981 decisions read), with duplicates merged. Nearly every decision links to the regulator's original.
+- Sources: the CMS Enforcement Tracker and GDPRhub (noyb), both CC BY-NC-SA 4.0, and Fino's own readings of official documents (2,986 decisions read), with duplicates merged. Nearly every decision links to the regulator's original.
 - Each decision has a permanent page at https://finoprivacy.com/decisions/<case number>.html, for example https://finoprivacy.com/decisions/ND-ES-105.html. The case number (e.g. ND/ES/105) is Fino's own: year / country code / number.
 - Fines in other currencies are converted to euro at the European Central Bank rate of the decision date and marked as estimates (≈).
 - Private individuals are never named; they are described (for example "Doctor").
-- The data files were built on 8 Dec 2026; the CMS Enforcement Tracker and GDPRhub were last read on 7 Dec 2026.
+- The data files were built on 9 Dec 2026; the CMS Enforcement Tracker and GDPRhub were last read on 7 Dec 2026.
 
 ## Connector
 
@@ -36,7 +36,7 @@ Facts about the data:
 - [Article 6: Lawfulness of processing](https://finoprivacy.com/gdpr/article-6.html): 1,559 decisions cite it
 - [Article 7: Conditions for consent](https://finoprivacy.com/gdpr/article-7.html): 171 decisions cite it
 - [Article 9: Processing of special categories of personal data](https://finoprivacy.com/gdpr/article-9.html): 353 decisions cite it
-- [Article 12: Transparent information, communication and modalities for the exercise of the rights of the data subject](https://finoprivacy.com/gdpr/article-12.html): 770 decisions cite it
+- [Article 12: Transparent information, communication and modalities for the exercise of the rights of the data subject](https://finoprivacy.com/gdpr/article-12.html): 769 decisions cite it
 - [Article 13: Information to be provided where personal data are collected from the data subject](https://finoprivacy.com/gdpr/article-13.html): 815 decisions cite it
 - [Article 14: Information to be provided where personal data have not been obtained from the data subject](https://finoprivacy.com/gdpr/article-14.html): 205 decisions cite it
 - [Article 15: Right of access by the data subject](https://finoprivacy.com/gdpr/article-15.html): 449 decisions cite it

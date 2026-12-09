@@ -3,8 +3,8 @@
   "name": "Fino corrections",
   "purpose": "Corrections recorded since 5 November 2026, so a reader can see what changed and why. The list says nothing about errors that have not been found or recorded. The Fino connector's corrections() tool returns this list unchanged.",
   "version": 2,
-  "updated": "2026-12-08",
-  "status": "1247 corrections are recorded. The list shows only the errors Fino found or was told about, so a page that is not on it is not proven correct: write to hello@finoprivacy.com and quote the decision number.",
+  "updated": "2026-12-09",
+  "status": "1253 corrections are recorded. The list shows only the errors Fino found or was told about, so a page that is not on it is not proven correct: write to hello@finoprivacy.com and quote the decision number.",
   "fields": {
    "id": "Running number, C-0001 and up",
    "date": "Day the correction went live (YYYY-MM-DD)",
@@ -13732,6 +13732,72 @@
    "what_was_wrong": "The \"Related decisions\" or \"Similar decisions\" section of 11 other pages (2020/EE/011, 2021/EE/001, 2022/EE/001, 2023/LT/001, 2025/EE/005, 2025/EE/007, 2025/EE/009, 2025/LT/007, 2025/LT/009, 2026/EE/001, 2026/LT/008) was updated. Each card in these lists shows a related decision’s party label, year, whether it has a fine, and an abbreviated list of its articles; it shows no outcome. The cards are rebuilt from the data: where a list shows one of the seven decisions corrected in this release, the card now shows that decision’s corrected articles, and a list that picks its entries by shared articles may now pick other decisions. The Estonia and Lithuania country pages and the filters on the fines list also now show the corrected rows of these seven decisions (articles, sector, party label).",
    "what_it_says_now": "The sections now follow the data of this release.",
    "evidence_url": "https://www.aki.ee/sites/default/files/documents/2025-11/Ettekirjutus-hoiatus%20isikuandmete%20kaitse%20asjas%2005.09.2025%20DirectMarketing%20O%C3%9C.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1248",
+   "date": "2026-12-09",
+   "fino_id": "2022/MT/008",
+   "page_url": "https://finoprivacy.com/decisions/2022-MT-008.html",
+   "what_was_wrong": "The page was a short summary by GDPRhub that did not say what the Maltese Commissioner decided beyond the finding, and it named no party.",
+   "what_it_says_now": "The page now gives Fino's own summary read in the decision of 27 December 2022 (IMI case CDP/IMI/LSA/22/2021): the company missed the one-month deadline for an access request, and the Commissioner reprimanded it and ordered it to provide the processing information and a copy of the data within ten days. The party is shown as an organisation (a private limited company in Malta); the complainant is not named. No fine is shown. The summary on the page was a GDPRhub (noyb) summary; it is now Fino's own summary, read in the regulator's decision, so the GDPRhub credit and the link to the GDPRhub listing are gone from the page; the page links the regulator’s own decision.",
+   "evidence_url": "https://edpb.europa.eu/system/files/2023-05/mt_2022-12decisionpublic_redacted_0.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1249",
+   "date": "2026-12-09",
+   "fino_id": "2019/PT/007",
+   "page_url": "https://finoprivacy.com/decisions/2019-PT-007.html",
+   "what_was_wrong": "The page showed no outcome label and a GDPRhub summary that said the CNPD 'disapplied' several provisions and found that they jeopardised the application of the GDPR.",
+   "what_it_says_now": "The page now shows the outcome 'Other Outcome', keeps the CNPD's reference Deliberação 2019/494, and describes the deliberation of 3 September 2019 as a general resolution to disapply specified parts of Law 58/2019 in future cases, by applying the GDPR directly. It is not a decision about a controller: no breach is found and no fine is imposed. The summary on the page was a GDPRhub (noyb) summary; it is now Fino's own summary, read in the regulator's decision, so the GDPRhub credit and the link to the GDPRhub listing are gone from the page; the page links the regulator’s own decision.",
+   "evidence_url": "https://www.cnpd.pt/umbraco/surface/cnpdDecision/download/121704",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1250",
+   "date": "2026-12-09",
+   "fino_id": "2021/LU/033",
+   "page_url": "https://finoprivacy.com/decisions/2021-LU-033.html",
+   "what_was_wrong": "The page showed the outcome 'Violation found' and listed Art. 37(1) as the rule involved. In the CNPD decision of 27 October 2021 (43FR/2021) the inquiry into whether a nonprofit association had to appoint a data protection officer was closed because the further inquiry did not establish that duty.",
+   "what_it_says_now": "The page now shows the outcome 'Other Outcome', lists no GDPR article as breached, explains that the CNPD closed the investigation without a finding or sanction, and no longer shows the 'Data protection officer' topic or places the page under that topic filter (the CNPD closed the inquiry; it did not find that the association needed an officer). The summary on the page was a GDPRhub (noyb) summary; it is now Fino's own summary, read in the regulator's decision, so the GDPRhub credit and the link to the GDPRhub listing are gone from the page; the page links the regulator’s own decision. The page now also shows the sector (Individuals and Private Associations), the sector of the party in the original decision.",
+   "evidence_url": "https://cnpd.public.lu/content/dam/cnpd/fr/decisions-fr/2021/Decision-43FR-2021-sous-forme-anonymisee.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1251",
+   "date": "2026-12-09",
+   "fino_id": "2021/LU/021",
+   "page_url": "https://finoprivacy.com/decisions/2021-LU-021.html",
+   "what_was_wrong": "The page showed the outcome 'Violation found', listed Arts 12 and 13 as the rules involved, and its summary said the CNPD issued a 'warning'. In the decision of 21 April 2021 (13FR/2021) the CNPD found a breach of Art. 13 only (the information given to employees about vehicle tracking) and issued a reprimand (rappel à l'ordre).",
+   "what_it_says_now": "The page now shows the outcome 'Reprimand', lists Art. 13 as the rule involved, says 'reprimand' and describes the party as a municipal administration (not 'employer'). It shows no fine: Luxembourg law excludes municipalities from the CNPD's fining power. The page is no longer listed under the fines-list topic “Requests to see, correct or delete data” (only Art. 13 was found breached, not Art. 12). The summary on the page was a GDPRhub (noyb) summary; it is now Fino's own summary, read in the regulator's decision, so the GDPRhub credit and the link to the GDPRhub listing are gone from the page; the page links the regulator’s own decision. The page now also shows the sector (Public Sector and Education), the sector of the party in the original decision.",
+   "evidence_url": "https://cnpd.public.lu/content/dam/cnpd/fr/decisions-fr/2021/Decision-13FR-2021-sous-forme-anonymisee.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1252",
+   "date": "2026-12-09",
+   "fino_id": "2021/NL/015",
+   "page_url": "https://finoprivacy.com/decisions/2021-NL-015.html",
+   "what_was_wrong": "The page's summary (a GDPRhub summary) described the practice as unnamed and its website as lacking appropriate security, and the page showed a generic violation-type label.",
+   "what_it_says_now": "The page now gives Fino's own summary read in the Dutch DPA's decision of 4 February 2021: an orthodontic practice was fined EUR 12,000 for an online registration form without an encrypted connection, in breach of Art. 32(1) GDPR. The amount and the article are unchanged; the generic violation-type label is no longer shown (the country page row now says 'Data security'), and the CMS Enforcement Tracker link and the GDPRhub link are gone from the page. The page is now also listed under the fines-list topic “Health and other sensitive data” (the form could transmit sensitive personal data, including children’s). The summary on the page was a GDPRhub (noyb) summary; it is now Fino's own summary, read in the regulator's decision, so the GDPRhub credit and the link to the GDPRhub listing are gone from the page; the page links the regulator’s own decision.",
+   "evidence_url": "https://autoriteitpersoonsgegevens.nl/sites/default/files/atoms/files/boete_orthodontiepraktijk.pdf",
+   "reported_by": "Fino check",
+   "credit": null
+  },
+  {
+   "id": "C-1253",
+   "date": "2026-12-09",
+   "fino_id": null,
+   "page_url": "https://finoprivacy.com/fines.html",
+   "what_was_wrong": "The \"Related decisions\" or \"Similar decisions\" section of 2 other pages (2022/MT/006, 2022/MT/007) was updated. Each card in these lists shows a related decision’s party label, year, whether it has a fine, and an abbreviated list of its articles; it shows no outcome. The cards are rebuilt from the data: where a list shows one of the five decisions corrected in this release, the card now shows that decision’s corrected articles and, for the Maltese decision, the party label “Organisation (private limited company in Malta)” instead of “Not named in the source” (the cards still show Arts 12, 15), and a list that picks its entries by shared articles may now pick other decisions. The titles of two pages not corrected here (2022/MT/006 and 2019/PT/008) are shorter than before: they no longer need a month or a regulator and date to be told apart from the pages of this release. The country pages for Malta, Portugal, Luxembourg and the Netherlands and the filters on the fines list also now show the corrected rows of these five decisions (articles, outcome, sector, party label).",
+   "what_it_says_now": "The sections now follow the data of this release.",
+   "evidence_url": "https://edpb.europa.eu/system/files/2023-05/mt_2022-12decisionpublic_redacted_0.pdf",
    "reported_by": "Fino check",
    "credit": null
   }
