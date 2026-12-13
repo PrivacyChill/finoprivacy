@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13 13:22:04",
+  "generated_at": "2026-12-13 17:36:40",
   "licence": "CC BY-NC-SA 4.0 — https://creativecommons.org/licenses/by-nc-sa/4.0/",
   "sources": [
     "enforcementtracker.com, provided by CMS (CC BY-NC-SA 4.0)",
@@ -9,9 +9,9 @@
   "stats": {
     "cases": 5007,
     "countries": 33,
-    "total_fines_eur": 8452231480,
+    "total_fines_eur": 8452231780,
     "latest_decision": "2026-11-17",
-    "last_run": "2026-12-13 13:22:03",
+    "last_run": "2026-12-13 17:36:38",
     "total_fines_eur_converted": 219399341
   },
   "last_fetch": "2026-12-07 03:33:04",
